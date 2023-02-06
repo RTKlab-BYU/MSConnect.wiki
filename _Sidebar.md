@@ -1,9 +1,9 @@
-* [Overview](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
-* [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
-* Data Structure
-* Usersettings
-* Systemsettings
-* [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
-* [Processing Nodes and visualization Nodes](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node)
-* [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
-* [FAQ](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/FAQ)
+### * [Overview](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
+### * [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
+### * Data Structure
+### * Usersettings
+### * Systemsettings
+### * [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
+### * [Processing Nodes and visualization Nodes](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node)
+### * [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
+### * [FAQ](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/FAQ)
