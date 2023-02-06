@@ -12,5 +12,3 @@ The platform is built with Python Django, JavaScript, and HTML and works with [R
 
 
 # How do I used my existing tools
-
-> 1. * 
