@@ -2,7 +2,7 @@
 * [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
    * How to configure docker-compose.yml
    * How to configure .django_secrets.env
-* Data Structure
+* [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
 * Usersettings
 * Systemsettings
 * [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
