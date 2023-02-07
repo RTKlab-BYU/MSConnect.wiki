@@ -1,0 +1,21 @@
+### Upsettings for everyone
+    
+
+
+* * **hide_othersresult**: Display only the user's data and conceal all other data.(If the admin enables secret mode in the system settings, the system will always conceal data belonging to other users and only display the user's own data.)
+* * **QC_pro_tool**: The quality control process for individual runs is automated using the combination of the selected processing application and preset. The format for this combination is specified as process_app_pk + "qc" + preset_number, for example, "1qc2" represents processing application 1 with preset 2.
+* * **workflow_tool**: The workflow_tool is a tool that automates the process of starting a processing task once a full study is completed. It works by searching for keywords in the sample records (factor_8_name, and factor_8_value).If the last uploaded record's "factor_8_name" is "study_group" and the last four characters of "factor_8_value" are "last", the workflow_tool will gather all the records within the same project name and study group (by removing the "last" from the "factor_8_value") and use the specified processing app and preset to initiate the processing task.
+* * **qc_1_name**: The name displayed in the record page for output_QC_number_1. The default is "Protein"
+* * **qc_2_name**: The name displayed in the record page for output_QC_number_2. The default is "Peptide"
+* * **qc_3_name**: The name displayed in the record page for output_QC_number_3. The default is "PSM"
+* * **qc_4_name**: The name displayed in the record page for output_QC_number_4. The default is "MS2"
+
+![image](https://user-images.githubusercontent.com/77813931/217332448-ae3c1e9f-112a-407f-813b-7e7ca3180196.png)
+
+
+
+### Upsettings for pro or staff users(Options only accessible in admin interface (pdm_server/admin/):
+**  **conversion_settings**: Json file settings for docker image, command before file and command after file
+**  **replace_raw_with_mzML**: replace the uploaded raw file with the converted mzML file (deleting the uploaded raw file) or keep the uploaded raw file. 
+![image](https://user-images.githubusercontent.com/77813931/217333041-274d2425-6323-4139-9ae4-5fafc05e32d5.png)
+
