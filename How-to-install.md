@@ -9,7 +9,7 @@
          * (Optional) You can comment out the build section if you want Docker to download the image instead of building it from the source code (this is generally faster).
     * Configure .django_secrets.env:
             Configure parameters used in the Django app, such as the time zone, debug mode, email server, Jupyter password, etc. You can leave them as they are or configure them as their names suggest.
-3. After configuring the files, start the app by running "docker-compose up" in the folder, or use the GUI mode to right-click the docker-compose.yml file and choose "Compose Up".
+3. After configuring the files, start the app by running "docker compose up" in the folder, or use the GUI mode to right-click the docker-compose.yml file and choose "Compose Up".
 
 
 
