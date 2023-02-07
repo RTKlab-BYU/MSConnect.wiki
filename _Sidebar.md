@@ -1,5 +1,6 @@
 * [Overview](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
 * [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
+   * How to configure docker-compose.yml
    * How to configure .django_secrets.env
 * Data Structure
 * Usersettings
