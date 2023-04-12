@@ -9,3 +9,4 @@
 * [Processing Nodes and visualization Nodes](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node)
 * [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
 * [FAQ](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/FAQ)
+*[Troubleshootings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings)
