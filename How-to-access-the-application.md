@@ -1,0 +1,1 @@
+App can be accessed locally(on the same machine) through type in ["localhost"](http://localhost/) in the browser
