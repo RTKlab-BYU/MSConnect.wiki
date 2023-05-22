@@ -1,1 +1,1 @@
-App can be accessed locally(on the same machine) through type in ["localhost"](http://localhost/) in the browser
+The application can be accessed locally (on the same machine) by typing ["localhost"](http://localhost/) into your browser's address bar.
