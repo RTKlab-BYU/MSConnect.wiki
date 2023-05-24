@@ -1,7 +1,7 @@
 **Installing the application on Linux is recommended over Windows due to easier installation and better performance. Nowadays, Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop].(https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview).**
 # Installation in Three Steps:
 
-1. **Install Docker Compose following the [official guide](https://docs.docker.com/compose/install/).**
+1. **Install Docker Compose following the <a href="https://docs.docker.com/compose/install/" target="_blank">Official guide</a>.**
 
 2. **Configure the application.** After [Downloading the repository](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/archive/refs/heads/master.zip), extract the file to a local folder, there are two files that need to be configured: .django_secrets.env_example and docker-compose.yml.       
     * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." in the beginning of the file name).
