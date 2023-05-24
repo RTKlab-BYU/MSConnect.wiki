@@ -2,6 +2,7 @@
 # Installation in Three Steps:
 
 1. **Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).**
+     (In old version of windows, if Docker required you to set up WSL 2, only need to follow step 4 and step 5, not step 6)
 
 2. **Configure the application.** After [Downloading the repository](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/archive/refs/heads/master.zip), extract the file to a local folder, there are two files that need to be configured: .django_secrets.env_example and docker-compose.yml.       
     * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." in the beginning of the file name).
