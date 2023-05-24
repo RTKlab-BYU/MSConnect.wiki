@@ -6,7 +6,7 @@
      (In older versions of Windows, if Docker prompts you to set up Windows Subsystem for Linux 2 (WSL 2), you only need to follow steps 4 and 5, not step 6. Once these steps are completed, a system reboot is necessary for the changes to take effect.)
 
 2. **Configure the application.** After [Downloading the repository](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/archive/refs/heads/master.zip), extract the file to a local folder, there are two files that need to be configured: .django_secrets.env_example and docker-compose.yml.       
-    * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." in the beginning of the file name).
+    * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." in the beginning of the file name, only delete the "_example" part).
     * Configure docker-compose.yml (docker configure file, optional but highly recommended) using any text editor(e.g., notepad, VS Code, etc.):
          * Configuring the storage locations for your data, including raw files and processed data, involves setting up to four different locations or drives. The primary storage is a required configuration, while the other three - secondary storage, remote storage, and offline storage - are optional but highly recommended to ensure redundancy.
 
