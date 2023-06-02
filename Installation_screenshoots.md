@@ -28,7 +28,7 @@
 
 
 # Start the application
-## Open command prompt; cd your_extract_folder; docker compose up to start the application.
+## Open command prompt; cd your_extract_folder (this command change your directory to your extract folder, replace it with your own folder location); docker compose up (start the application).
 ![1](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/77813931/035b4a93-27b6-4c5e-a419-a53611721cb3)
 ## Docker downloading
 ![2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/77813931/189e4e9f-3c64-44be-bba9-260e5678913a)
