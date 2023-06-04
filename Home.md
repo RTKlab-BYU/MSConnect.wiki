@@ -36,5 +36,5 @@ There are various methods for utilizing 3rd party applications, depending on the
 4. Other 3rd party software, [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
 
 # Demo site (limited functionality)
-A demo site can be accessed at http://proteomicsdata.com:8090, there is no processing functionality provides here.
+A demo site can be accessed at http://proteomicsdata.com:8090, there is no processing functionality provides here, default user is admin/proteomicsdatamanager
 
