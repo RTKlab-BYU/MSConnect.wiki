@@ -35,4 +35,6 @@ There are various methods for utilizing 3rd party applications, depending on the
 3. Docker containers, conversion_settings in usersettings or [Jupiter Notebook](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
 4. Other 3rd party software, [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
 
+# Demo site (limited functionality)
+A demo site can be accessed at http://proteomicsdata.com:8090, there is no processing functionality provides here.
 
