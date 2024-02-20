@@ -1,4 +1,4 @@
-**Installing the application on Linux is recommended over Windows due to easier installation and better performance. Nowadays, Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop].(https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview).**
+**Installing the application on Linux is recommended over Windows due to easier installation and better performance. Nowadays, Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop]. (https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview).**
 # Installation in Three Steps:
 
 1. **Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).**
@@ -7,10 +7,10 @@
 
    For Windows systems, Docker Desktop must be manually started. You can do this by clicking the Docker Desktop icon, which allows the application to run in the background.  
 
-   **[Screenshots for step-by-step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#install-docker)** 
+   **[Screenshots for a step-by-step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#install-docker)** 
 
 2. **Configure the application.** After [Downloading the repository](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/archive/refs/heads/master.zip), and extracting the file to a local folder, two files need to be configured: .django_secrets.env_example and docker-compose.yml.       
-    * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." in the beginning of the file name, only delete the "_example" part).
+    * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." at the beginning of the file name, only delete the "_example" part).
     * Configure docker-compose.yml (docker configure file, required) using any text editor(e.g., notepad, VS Code, etc.):
          * Configuring the storage locations for your data, including raw files and processed data, involves setting up to four different locations or drives. The primary storage is a required configuration, while the other three - secondary storage, remote storage, and offline storage - are optional but highly recommended to ensure redundancy.
            If the specified folders do not exist, the system may return an error. Thus, to ensure compatibility, all four drives are set to the 'C' drive in a Windows system by default. However, you can change any of these storage locations by modifying the corresponding 'source' field in the 'bind' section (**only change the 'source' field, do not alter the 'target' field**).
@@ -31,7 +31,7 @@
 Alternatively, if you have installed Visual Studio Code or another integrated development environment (IDE) with the appropriate extensions, you can right-click the docker-compose.yml file and select "Compose Up". If you encounter any errors, refer to the [troubleshooting page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings) for potential solutions and advice.
 
 
-**if installed properly, you should see a screen similar to the following screenshoot.**
+**If installed properly, you should see a screen similar to the following screenshot.**
 
 **What's Next?
 [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)**
