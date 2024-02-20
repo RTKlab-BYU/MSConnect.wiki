@@ -7,9 +7,9 @@
 
    For Windows systems, Docker Desktop must be manually started. You can do this by clicking the Docker Desktop icon, which allows the application to run in the background.  
 
-   **[Screenshots for step by step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#install-docker)** 
+   **[Screenshots for step-by-step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#install-docker)** 
 
-2. **Configure the application.** After [Downloading the repository](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/archive/refs/heads/master.zip), extract the file to a local folder, there are two files that need to be configured: .django_secrets.env_example and docker-compose.yml.       
+2. **Configure the application.** After [Downloading the repository](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/archive/refs/heads/master.zip), and extracting the file to a local folder, two files need to be configured: .django_secrets.env_example and docker-compose.yml.       
     * Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." in the beginning of the file name, only delete the "_example" part).
     * Configure docker-compose.yml (docker configure file, required) using any text editor(e.g., notepad, VS Code, etc.):
          * Configuring the storage locations for your data, including raw files and processed data, involves setting up to four different locations or drives. The primary storage is a required configuration, while the other three - secondary storage, remote storage, and offline storage - are optional but highly recommended to ensure redundancy.
