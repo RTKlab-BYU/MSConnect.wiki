@@ -7,7 +7,7 @@ Installation takes 4 simple steps
 
 Now your server should be functional. If you run into any errors see the [Troubleshooting Guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings)
 
-*** **Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).**
+*** Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).
 
    (In older versions of Windows, if Docker prompts you to set up Windows Subsystem for Linux 2 (WSL 2), you only need to follow steps 4 and 5, not step 6. Once these steps are completed, a system reboot is necessary for the changes to take effect.)
 
