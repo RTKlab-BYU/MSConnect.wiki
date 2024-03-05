@@ -1,4 +1,4 @@
-**Installing the application on Linux is recommended over Windows due to easier installation and better performance. Nowadays, Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop]. (https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview).**
+**Installing the application on Linux is recommended over Windows due to an easier installation process and better performance. Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop]. (https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview). While it is recommended, it is not required**
 # Installation in Three Steps:
 
 1. **Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).**
