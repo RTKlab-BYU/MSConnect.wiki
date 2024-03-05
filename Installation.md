@@ -43,3 +43,7 @@ Start the app. After you have configured the necessary files, you can start the 
 [Screenshots for step by step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#start-the-application)
 
 Alternatively, if you have installed Visual Studio Code or another integrated development environment (IDE) with the appropriate extensions, you can right-click the docker-compose.yml file and select "Compose Up". If you encounter any errors, refer to the [troubleshooting page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings) for potential solutions and advice.
+
+
+
+Now you can access the data manager, to learn how: [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
