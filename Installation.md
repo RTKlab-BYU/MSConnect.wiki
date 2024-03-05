@@ -6,6 +6,8 @@ Installation takes 5 steps
 4. Configure docker-compose.yml
 5. Run docker-compose up
 
+**[Screenshots for a step-by-step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#install-docker)** 
+
 Now your server should be functional. If you run into any errors see the [Troubleshooting Guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings)
 
 
@@ -17,5 +19,3 @@ Now your server should be functional. If you run into any errors see the [Troubl
    (In older versions of Windows, if Docker prompts you to set up Windows Subsystem for Linux 2 (WSL 2), you only need to follow steps 4 and 5, not step 6. Once these steps are completed, a system reboot is necessary for the changes to take effect.)
 
    For Windows systems, Docker Desktop must be manually started. You can do this by clicking the Docker Desktop icon, which allows the application to run in the background.  
-
-   **[Screenshots for a step-by-step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#install-docker)** 
