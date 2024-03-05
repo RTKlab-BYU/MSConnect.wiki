@@ -10,9 +10,9 @@ Now your server should be functional. If you run into any errors see the [Troubl
 
 
 
-**Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).**
+**Installing Docker Compose**
 -
-
+   It will be easiest if you follow the [Docker Guide] (https://docs.docker.com/compose/install/).
    (In older versions of Windows, if Docker prompts you to set up Windows Subsystem for Linux 2 (WSL 2), you only need to follow steps 4 and 5, not step 6. Once these steps are completed, a system reboot is necessary for the changes to take effect.)
 
    For Windows systems, Docker Desktop must be manually started. You can do this by clicking the Docker Desktop icon, which allows the application to run in the background.  
