@@ -35,3 +35,11 @@ The format for specifying storage locations differs based on your operating syst
 
 You can configure up to four storage locations(primary_storage, secondary_storage, remote_storage, offline_storage) for use in the app. If you're not using all of them, you can either comment out the unused ones using "#" or point them to an empty folder (recommended for easy future expansion). The naming conventions for storage locations, such as "remote_storage," do not need to be taken literally. For instance, "remote_storage" does not necessarily have to point to a remote folder. These are default names and can point to any location based on your preference and requirements. 
 
+Run docker-compose up
+-
+
+Start the app. After you have configured the necessary files, you can start the app by running the command "docker compose up" in the directory of the extracted folder (usually named Proteomic-Data-Manager-master). You can do this in the Command Prompt for Windows [(Guide)](https://www.digitalcitizen.life/command-prompt-how-use-basic-commands/) or the Terminal for Mac or Linux [(Guide)](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview). If you encounter a "file exists" error, simply retrying the command usually resolves the issue.
+
+[Screenshots for step by step guide](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#start-the-application)
+
+Alternatively, if you have installed Visual Studio Code or another integrated development environment (IDE) with the appropriate extensions, you can right-click the docker-compose.yml file and select "Compose Up". If you encounter any errors, refer to the [troubleshooting page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings) for potential solutions and advice.
