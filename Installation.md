@@ -46,4 +46,4 @@ Alternatively, if you have installed Visual Studio Code or another integrated de
 
 
 
-Now you can access the data manager, to learn how: [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
+Now you can access the data manager, to learn how click here [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
