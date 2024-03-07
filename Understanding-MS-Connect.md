@@ -64,3 +64,6 @@ Now scroll down and click enable in the same location
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/12dfd66e-c367-4383-971e-7532eef527d0)
 
 Now the app will be present in the processing or visualization tab. You can disable and uninstall through a similar process.
+
+
+# Advanced Settings
