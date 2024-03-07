@@ -98,7 +98,7 @@ Custom Value
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/a3d49eaa-2f94-4b28-834c-089b9c44ab51)
    -
-Each of these Parameters can be used interchangeably to isolate the exact record you are looking for with ease
+Each of these Parameters can be used interchangeably to isolate a record easily.
 
 
 # Settings
