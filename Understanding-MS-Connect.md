@@ -31,6 +31,38 @@ To install visualization tools click the "Get More" button to move to the [App C
 
 
 # Records
+The view Records tab is used to search the database for previously recorded data.
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
+
+There are several parameters you can use to search for data. To help you better understand the parameters that may be searched 
+
+
+
+Record Name
+   - Run Name of File
+Project Name
+   - 
+Pk(Record Number)
+   -
+QC1 Range
+   -
+Notes
+   -
+Description
+   -
+Record Creator
+   - This will only display records by the selected user
+   -
+Instrument Serial
+   -
+Custom parameter & Custom value
+   -
+Time from & Time up to
+   -
+Java Search
+   -
+
 
 
 # Settings
@@ -67,3 +99,19 @@ Now the app will be present in the processing or visualization tab. You can disa
 
 
 # Advanced Settings
+
+
+# Record Details
+This page displays important data related to the selected file.
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1af60010-5de3-4be5-9efe-3fa692984b1c)
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2502811a-2866-40f1-a19e-a32458876276)
+
+Important information that is stored
+   - Run ID:
+   - Run Name
+   - Project name
+   - User
+   - Description
+   - 
+
