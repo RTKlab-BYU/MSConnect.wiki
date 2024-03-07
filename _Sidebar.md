@@ -1,4 +1,13 @@
 * [Overview](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
+   * [Dashboard](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#dashboard)
+   * [Visualization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#visualization)
+   * [Processing](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#processing)
+   * [Records](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#records)
+   * [Settings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#settings)
+   * [Advanced](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#advanced)
+   * [Help](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#help)
+   * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#app-center)
+   * [Advanced Settings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#advanced-settings)
 * [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
    * How to configure docker-compose.yml
    * How to configure .django_secrets.env
