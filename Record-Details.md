@@ -9,9 +9,15 @@ Accessing a record detail.
 - You can search for a record detail on the [Records]() Page
 
 ## Information
+**Run ID** is a numerical value assigned to each record in the order that they were recorded
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/de335b86-310b-4d9e-a2a2-f75fae20d798)
 
+**Project Name** is the name you assigned to the project
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/621039ad-4104-4fc3-96db-30eda38439fc)
+
+**User** is the user assigned to the project
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2eea6465-c26d-4fc2-bb51-c08c245c5361)
 
