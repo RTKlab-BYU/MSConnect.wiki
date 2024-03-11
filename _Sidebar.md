@@ -12,6 +12,7 @@
    * [Advanced](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
    * [Help]()
    * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/App-Center)
+   * [Record Detail](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
 
 ### Advanced Data
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
