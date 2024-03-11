@@ -41,4 +41,5 @@ Accessing a record detail.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/904e0f3d-ebaf-4d72-aca2-aec295c09c97)
 
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/5760d62d-485e-43a2-9efc-1f04f57f6670)
 
