@@ -4,14 +4,14 @@
 * [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
 
 ### Website Pages
-   * [Dashboard](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#dashboard)
-   * [Visualization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#visualization)
-   * [Processing](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#processing)
-   * [Records](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#records)
-   * [Settings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#settings)
-   * [Advanced](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#advanced)
-   * [Help](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#help)
-   * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#app-center)
+   * [Dashboard](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Dashboard)
+   * [Visualization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Visualization)
+   * [Processing](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing)
+   * [Records](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records)
+   * [Settings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Usersettings)
+   * [Advanced](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
+   * [Help]()
+   * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/App-Center)
 
 ### Advanced Data
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
