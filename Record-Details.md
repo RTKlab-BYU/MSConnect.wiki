@@ -7,3 +7,7 @@ This page displays important data related to the selected file. In the Records t
 Accessing a record detail.
 - Every uploaded file has a record detail.
 - You can search for a record detail on the [Records]() Page
+
+## Information
+
+## Actions
