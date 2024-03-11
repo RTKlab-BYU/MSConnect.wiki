@@ -62,3 +62,7 @@ Custom Value
 
 **Java Search**
    - This search feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching.
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/a3d49eaa-2f94-4b28-834c-089b9c44ab51)
+   -
+Each of these Parameters can be used interchangeably to isolate a record easily.
