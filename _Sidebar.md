@@ -2,7 +2,7 @@
 * [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
 * [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
 
-Website Pages
+### Website Pages
    * [Dashboard](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#dashboard)
    * [Visualization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#visualization)
    * [Processing](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#processing)
@@ -11,6 +11,7 @@ Website Pages
    * [Advanced](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#advanced)
    * [Help](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#help)
    * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#app-center)
+
 
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
 
