@@ -8,6 +8,11 @@ Accessing a record detail.
 - Every uploaded file has a record detail.
 - You can search for a record detail on the [Records]() Page
 
+To access the records Detail page Click on the Pk value displayed on the records tab.
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/87a9c7fb-6c79-48df-83fe-22d4254f2e75)
+
+
 ## Information
 **Run ID** is a numerical value assigned to each record in the order that they were recorded
 
