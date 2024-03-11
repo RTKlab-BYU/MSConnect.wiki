@@ -37,11 +37,11 @@ Accessing a record detail.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/50951144-4f5c-4fb5-84fc-f794a390ae2e)
 
-**Run Name** is the name of this specific record data file
+**Upload Time** is the time when the record was uploaded
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/4a698435-6878-4086-87a8-7e0affd8d295)
 
-
+**Run Name** is the name of this specific record data file
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/03ffcf3e-755a-4772-8933-57d5b0935b5f)
 
@@ -67,17 +67,22 @@ Accessing a record detail.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/d64fb22a-2432-4269-93dc-ea80653522ef)
 
-
+**Comments** is a section where notes can be taken and stored about the data
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/904e0f3d-ebaf-4d72-aca2-aec295c09c97)
 
+**Add Attachments** is a section that allows for any file type to be uploaded. This is important if you store data on a document and want to store it with the record.
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/5760d62d-485e-43a2-9efc-1f04f57f6670)
+
+**Compare** Insert a run ID to be compared and click compare to display the two plotly graphs over each other.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/ad86a3fe-5f45-4457-93ee-572641bb3fbe)
 
+**Delete** is clicked if the record needs to be deleted
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3ebeb21c-2ddf-46c9-9656-db8ab9345718)
 
-![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/d64fb22a-2432-4269-93dc-ea80653522ef)
-
+**Plotly Chart**
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3875f6b0-8d1c-4330-96eb-b1f2317a297a)
