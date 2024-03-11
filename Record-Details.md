@@ -15,6 +15,7 @@ Accessing a record detail.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2eea6465-c26d-4fc2-bb51-c08c245c5361)
 
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2ef88ea4-1c95-4110-ac37-a846a6f0b21d)
 
 
 ## Actions
