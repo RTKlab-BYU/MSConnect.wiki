@@ -1,0 +1,9 @@
+
+This page displays important data related to the selected file. In the Records tab, this is the Data that is searched to assist in finding records. All important data relating to a file is recorded here.
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1af60010-5de3-4be5-9efe-3fa692984b1c)
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2502811a-2866-40f1-a19e-a32458876276)
+
+Accessing a record detail.
+- Every uploaded file has a record detail.
+- You can search for a record detail on the [Records]() Page
