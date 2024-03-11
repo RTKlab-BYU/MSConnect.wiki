@@ -1,4 +1,8 @@
 * [Overview](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
+* [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
+* [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
+
+Website Pages
    * [Dashboard](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#dashboard)
    * [Visualization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#visualization)
    * [Processing](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#processing)
@@ -7,12 +11,10 @@
    * [Advanced](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#advanced)
    * [Help](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#help)
    * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#app-center)
-   * [Advanced Settings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#advanced-settings)
-* [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
-* [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
+
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
-* [Usersettings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Usersettings)
-* Systemsettings
+
+
 * [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
 * [Processing Nodes and visualization Nodes](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node)
 * [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
