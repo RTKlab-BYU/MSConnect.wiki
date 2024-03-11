@@ -21,27 +21,47 @@ Accessing a record detail.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2eea6465-c26d-4fc2-bb51-c08c245c5361)
 
+**Description** This is passed on data from the [Raw file uploader](). It should display a description of the data
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2ef88ea4-1c95-4110-ac37-a846a6f0b21d)
 
+**Instrument Model** is an output from the machine the data was processed by
+ 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/b2ad291c-2ae3-47b3-b03e-af66d0eb0de8)
+
+**Column SN** describes information about the column
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/05fbbd69-f3c5-433a-927f-f3358194b602)
 
+**Deletes after 3 Months/Temp data** tells the program how long to hold onto your program before it deletes this data
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/50951144-4f5c-4fb5-84fc-f794a390ae2e)
+
+**Run Name** is the name of this specific record data file
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/4a698435-6878-4086-87a8-7e0affd8d295)
 
+**QC Data** is data that is recorded after the record is run through a processor. By default QC number1 is protein, QC number2 is peptide, QC number3 is PSM, and QC number4 is MS2. This is dependent on the type of data file that is being run. The QC time is when the data has been published.
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/03ffcf3e-755a-4772-8933-57d5b0935b5f)
+
+**Acquisition Start Time** is when the file was uploaded and started Processing
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/0017fa94-dad2-4b5d-8e82-d3334189d529)
 
+**Instrument Serial Number** is a serial ID that is given based on the machine the data was collected from. 
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/ef133fbc-d1ea-4c80-83b4-2618348084f7)
+
+**SPE SN** is... I Don't know yet
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/464e487d-811f-4fd5-ac60-cab26470ea57)
 
+**All Storage links** display where this record is stored in the storage. If you change the **Run Name**, save, and run "Update File name" it will change the name of the file
+
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/18cf947f-fa0c-4205-ac7d-3021f6cfac55)
 
-![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/d64fb22a-2432-4269-93dc-ea80653522ef)
+**
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3875f6b0-8d1c-4330-96eb-b1f2317a297a)
 
@@ -52,3 +72,5 @@ Accessing a record detail.
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/ad86a3fe-5f45-4457-93ee-572641bb3fbe)
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3ebeb21c-2ddf-46c9-9656-db8ab9345718)
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/d64fb22a-2432-4269-93dc-ea80653522ef)
