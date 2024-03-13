@@ -1,4 +1,4 @@
-The App Center is used to download and install processing and visualization apps for analyzing data 
+This page is used to download and install the processing and visualization apps for analyzing data 
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/951a6c95-1560-47ff-9c4e-3649a0140f13)
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/6983f9fd-a96f-4cf4-a8ab-92a880c367c9)
