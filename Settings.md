@@ -31,13 +31,24 @@
 
 **Automatic Workflow Settings**
 
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/4f8d8afe-e89e-4849-8909-21381a6c01ea)
+
 **Replace Original Data with mzML format**
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/610369fd-348b-4433-b0ce-8b7d93652cd0)
 
 **Enable Extraction Information From Upload File**
 
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/367641f7-7308-4b66-92e2-5d41d4f48149)
+
 **Save**
 
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/7bcd2d05-afad-4062-be71-aa0c7b17f915)
+
 **Advanced System Settings**
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/7ac66e0c-d3f8-4c34-93fc-20908486a38a)
+
 
 
 
