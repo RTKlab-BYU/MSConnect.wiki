@@ -1,4 +1,4 @@
-The view Records tab is used to search the database for previously recorded data.
+This tab is used to search through the database using previously recorded data. 
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
 
