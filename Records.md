@@ -1,4 +1,4 @@
-This tab is used to search through the database using previously recorded data. 
+This tab is used to search through the database for specific records. 
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
 
