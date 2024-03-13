@@ -1,8 +1,43 @@
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/0865cf7c-4494-4821-9d67-271627a5567c)
 
+### Settings
+
+**Hide Other users** - Display only the user's data and conceal all other data. (Default settings can be set in the Admin settings.)
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/90008c9d-a654-47a2-9681-eddc60f653a8)
 
 
+**Automatic QC Setting** - The quality control process for individual runs is automated using the combination of the selected processing application and preset. The format for this combination is specified as process_app_pk + "qc" + preset_number, for example, "1qc2" represents processing application 1 with preset 2.
 
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8b26bbe2-442e-4164-a779-e97ee9d36693)
+
+
+**QC 1 Name**
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3fe2d901-55e5-4ea1-9fa2-3123d9be8582)
+
+**QC 2 Name**
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/c1850a82-6623-4b7c-b5e8-4e57988cf0a1)
+
+**QC 3 Name**
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/dfc485fb-ea2f-4a3e-9f62-230372f586fc)
+
+**QC 4 Name**
+
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/10822d17-fece-437b-9634-a57e64e8913d)
+
+
+**Automatic Workflow Settings**
+
+**Replace Original Data with mzML format**
+
+**Enable Extraction Information From Upload File**
+
+**Save**
+
+**Advanced System Settings**
 
 
 
