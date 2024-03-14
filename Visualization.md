@@ -12,6 +12,9 @@ To install visualization tools click the "Get More" button to move to the [App C
 
 ### Future Default Visualization Methods
 **Single Cell workflow (RTK)** - Generates error 404
+
 **QC Data Comparison** - Generates error 404
+
 **Chatgpt chat** - Generates error 404
+
 **DDA, DIA, and WWA (Visualization)** - Generates error 404
