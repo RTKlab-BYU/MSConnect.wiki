@@ -29,7 +29,7 @@
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/10822d17-fece-437b-9634-a57e64e8913d)
 
 
-**Automatic Workflow Settings**
+**Automatic Workflow Settings** - A tool that automates the process of starting a processing task once a full study is completed. It works by searching for keywords in the sample records (factor_8_name, and factor_8_value). If the last uploaded record's "factor_8_name" is "study_group" and the last four characters of "factor_8_value" are "last", the selected tool will gather all the records within the same project name and study group (by removing the "last" from the "factor_8_value") and use the specified processing app and preset to initiate the processing task.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/4f8d8afe-e89e-4849-8909-21381a6c01ea)
 
