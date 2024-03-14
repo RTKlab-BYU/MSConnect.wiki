@@ -5,7 +5,7 @@ The visualization tool displays a collection of tools that can be used to visual
 To install visualization tools click the "Get More" button to move to the [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#app-center) page.
 
 ### Current Default Visualization Methods
-**Peptides vs Time** can be used to overlay two recorded records
+**Peptides vs Time** can be used to overlay two records
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/dcf6145e-fab7-4c75-8ba4-99451ef8728d)
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/b23b88cd-32e4-4646-a351-1deeeaaa135c)
