@@ -91,3 +91,9 @@ To access the records Detail page Click on the Pk value displayed on the records
 **Plotly Chart**
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3875f6b0-8d1c-4330-96eb-b1f2317a297a)
+
+Ion Intensity / Ab
+Injection Time /ms
+BIC - Base ion Chromatogram
+TIC - Total Ion Chromatogram
+MS2 Injection Time 
