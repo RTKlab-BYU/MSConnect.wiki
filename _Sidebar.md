@@ -14,6 +14,7 @@
    * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/App-Center)
    * [Record Detail](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
    * [Advanced System Settings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-System-Settings)
+   * [Django Admin Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Django-Admin-Page)
 
 ### Advanced Data
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
