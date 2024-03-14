@@ -25,6 +25,8 @@
 ### Saved Visualizations
 
 ### System Settings
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/b1713d02-956b-4acc-8363-1b9e9908f60d)
+
 
 ### user Settings
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1ad33cb9-1053-4e45-bb65-fe0255289443)
