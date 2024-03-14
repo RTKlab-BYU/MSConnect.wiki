@@ -45,7 +45,7 @@
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/7bcd2d05-afad-4062-be71-aa0c7b17f915)
 
-**Advanced System Settings**
+**Advanced System Settings** - Clicking this button takes you to the Advanced Admin settings for data storage. [Advanced Settings Wiki page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-System-Settings)
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/7ac66e0c-d3f8-4c34-93fc-20908486a38a)
 
