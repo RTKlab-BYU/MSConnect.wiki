@@ -88,6 +88,6 @@ To access the records Detail page Click on the Pk value displayed on the records
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3ebeb21c-2ddf-46c9-9656-db8ab9345718)
 
-**Plotly Chart**
+**Plotly Chart** - to learn more about this graph details are explained [here](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Visualization#analyzing-a-diagram)
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3875f6b0-8d1c-4330-96eb-b1f2317a297a)
