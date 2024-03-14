@@ -21,16 +21,10 @@ To install visualization tools click the "Get More" button, this will take you t
 **DDA, DIA, and WWA (Visualization)** - Generates error 404
 
 ### Analyzing a diagram
-There is an X-axis and a Y-axis
-
-
-Ion Intensity / Ab
-Injection Time /ms
-
-
-BIC - Base ion Chromatogram
-TIC - Total Ion Chromatogram
-MS2 Injection Time 
+There is an X-axis and a Y-axis. The X-axis represents time in minutes. The Y-axis is dependent on which graph is being viewed.
+   - Base ion Chromatogram (BIC) uses the Ion Intensity / Ab Y-axis
+   - Total Ion Chromatogram (TIC) uses the Ion Intensity / Ab Y-axis
+   - MS2 Injection Time uses the Injection Time /ms Y-axis
 
 **Tools**
 - Download ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1fbbd12a-7d54-46cb-a77e-c4dbe58aa059)
