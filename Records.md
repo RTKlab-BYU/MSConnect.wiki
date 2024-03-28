@@ -1,8 +1,8 @@
-The **Records Page** is used to search and access specific record documents on the MC Connect Platform. Multiple search parameters can be used together to pinpoint specific records. 
+The **Records Page** is used to search and access specific record documents on the MC Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded.
 
-### Search Parameters - There are several parameters you can use to search for data. To help you better understand the parameters that may be searched 
-* **Record Name** - Run Name of File
-* **Project Name** - This is the display name of the project
+### Search Parameters - There are several parameters that can be used together to narrow down a search. 
+* **Record Name** - This is the name of the record (This can be changed in the record Detail)
+* **Project Name** - This is the display name of the project (This is from the raw file uploader)
 * **Pk(Record Number)** -This value is associated with the Run Number. This value can also be used in a range.
 * **QC1 Range** - This functions the same as the Pk range tool but it functions for the QC1 (or Protein by default parameter. You can modify this name in the settings tab.)
 * **Notes** - This would be used to find a record with specific keywords in the notes. Notes are usually typed after data is processed
