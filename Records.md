@@ -1,7 +1,5 @@
 This page is used to search through the database for specific records. 
 
-![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
-
 ### Search Parameters
 
 There are several parameters you can use to search for data. To help you better understand the parameters that may be searched 
@@ -78,3 +76,16 @@ Custom Value
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/a3d49eaa-2f94-4b28-834c-089b9c44ab51)
    -
 Each of these Parameters can be used interchangeably to isolate a record.
+
+
+
+## Figure 1
+```
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
+```
+
+## Figure 2
+```
+
+```
+
