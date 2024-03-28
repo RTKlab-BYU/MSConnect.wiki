@@ -80,9 +80,7 @@ Each of these Parameters can be used interchangeably to isolate a record.
 
 
 ## Figure 1
-```
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
-```
 
 ## Figure 2
 ```
