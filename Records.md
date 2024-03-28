@@ -15,8 +15,10 @@ The **Records Page** is used to search and access specific record documents on t
 - This feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching. It is not labeled, It is located in the red box in [Figure 2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-2)
 
 ### Opening a Record File
+To view the Record Detail Page, go to the table at the bottom of the page, under the Pk column click on the blue Pk number to open the record detail.
 
 ### Downloading an original File
+To download the original file, go to the table at the bottom of the page, under the File tab, click on the blue file size to download
 
 ### Using a Range
 A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
