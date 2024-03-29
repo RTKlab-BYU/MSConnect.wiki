@@ -1,6 +1,19 @@
-The **Records Page** is used to search and access specific record documents on the MC Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded.
+The **Records Page** is used to search and access specific record documents on the MC Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded. At the bottom of the page there is a table that displays the last 100 latest runs. 
 
-### Search Parameters - Several parameters can be used together to narrow down a search to a specific record or records.
+### Record Table - This table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
+* **Pk** - When a run is recorded it is given a Pk or Record Number in the order it was recorded. Clicking on this number will redirect you to the Record Detail page.
+* **Name** - The display name of the project
+* **Protein** - QC number1
+* **Peptide** - QC number2 
+* **PSM** - QC number3 
+* **MS2** - QC number4
+* **Tool** - displays which processer was used to analyze the data
+* **File** - Clicking this downloads the file to your computer
+* **Acquisition** - This is when the record was first recorded 
+* **Creator** - displays the user that created the record
+* **Notes** - displays any notes recorded on the record
+
+### Specific Search - Several parameters can be used together to narrow down a search to a specific record or records.
 * **Record Name** - The name of the record (This can be changed in the record Detail)
 * **Project Name** - The display name of the project (This is imported from the Raw File Uploader)
 * **Pk(Record Number)** - Every time a record is made it is given a Pk or Record Number in the order it was created. This Search function is [range-compatible](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range).
@@ -13,12 +26,6 @@ The **Records Page** is used to search and access specific record documents on t
 
 ### JavaScript Search 
 - This feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching. It is not labeled, It is located in the red box in [Figure 2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-2)
-
-### Opening a Record File
-To view the Record Detail Page, go to the table at the bottom of the page, under the Pk column click on the blue Pk number to open the record detail.
-
-### Downloading an original File
-To download the original file, go to the table at the bottom of the page, under the File tab, click on the blue file size to download
 
 ### Using a Range
 A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
