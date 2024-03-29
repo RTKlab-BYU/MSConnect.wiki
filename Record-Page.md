@@ -27,22 +27,6 @@ The **Records Page** is used to search and access specific record documents on t
 ### JavaScript Search 
 - This feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching. It is not labeled, It is located in the red box in [Figure 2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-2)
 
-### Using a Range
-A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
-
-It can be used in three different ways. First, parameter to parameter. This is done by first inserting your smaller parameter followed by a hyphen and the bigger parameter.
-```
-300-500
-```
-Second, is used to search from 0 to the parameter. This is done by inserting a hyphen followed by the parameter.
-```
--500
-```
-Third, is used to search from the parameter to infinity. This is done by inserting the parameter.
-```
-500
-```
-
 ### Using Custom parameters 
 Ex.
 ```
@@ -59,6 +43,22 @@ Custom Parameter
 spe_sn
 Custom Value
 30
+```
+
+### Using a Range
+A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
+
+It can be used in three different ways. First, parameter to parameter. This is done by first inserting your smaller parameter followed by a hyphen and the bigger parameter.
+```
+300-500
+```
+Second, is used to search from 0 to the parameter. This is done by inserting a hyphen followed by the parameter.
+```
+-500
+```
+Third, is used to search from the parameter to infinity. This is done by inserting the parameter.
+```
+500
 ```
 
 ### Example Search
