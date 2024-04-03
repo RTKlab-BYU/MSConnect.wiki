@@ -66,17 +66,17 @@ Third, is used to search from the parameter to infinity. This is done by inserti
 ### Example Search
 
 ## Figure 1
-What the Records Page looks like after files are inserted into MS connect
+A screenshot of the Records Page when opening it after records have been uploaded to the database.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
 
 ## Figure 2
-What the table looks like
+A screenshot of the table that is displayed at the bottom of the record Page.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/6ead508f-cae0-499f-b671-81749dd160e0)
 
 
 ## Figure 3
-The red box shows the location of the JavaScript Search feature.
+A screenshot of the Records Page, the red box shows where the secondary search function is.
 
 ![311048074-8773a5fa-c310-472f-a3dc-35035bd84b93](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/fce40f8f-3579-4c88-9753-6b9d72a80b13)
