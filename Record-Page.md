@@ -1,40 +1,51 @@
 The **Records Page** is used to search and access specific record documents on the MC Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded. At the bottom of the page, there is a table that displays the last 100 latest runs. 
 
-### Record Table - This table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
+### Record Table - The data table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
 * **Pk** - When a run is recorded it is given a Pk or Record Number in the order it was recorded. Clicking on this number will redirect you to the Record Detail page.
 * **Name** - Displays the name of the record
-* **Protein** - Displays the QC number 1, pulled information from the data processor. The name of this column can be changed in the settings page.
-* **Peptide** - Displays the QC number 2, pulled information from the data processor. The name of this column can be changed in the settings page.
-* **PSM** - Displays the QC number 3, pulled information from the data processor. The name of this column can be changed in the settings page.
-* **MS2** - Displays the QC number 4, pulled information from the data processor. The name of this column can be changed in the settings page.
+* **Protein** - Displays the QC number 1, pulled information from the data processor. The name of this column can be changed on the settings page.
+* **Peptide** - Displays the QC number 2, pulled information from the data processor. The name of this column can be changed on the settings page.
+* **PSM** - Displays the QC number 3, pulled information from the data processor. The name of this column can be changed on the settings page.
+* **MS2** - Displays the QC number 4, pulled information from the data processor. The name of this column can be changed on the settings page.
 * **Tool** - Displays used to analyze the data.
 * **File** - Displays how big the records data file is. Clicking this downloads the file to your computer.
 * **Acquisition** - Displays when the record was first recorded in the database.
 * **Creator** - Displays the user that created the record.
 * **Notes** - Displays any notes recorded on the record.
 
-### Specific Search - Several parameters can be used together to narrow down a search to a specific record or records.
-* **Record Name** - The name of the record (This can be changed in the record Detail)
-* **Project Name** - The display name of the project (This is imported from the Raw File Uploader)
-* **Pk(Record Number)** - Every time a record is made it is given a Pk or Record Number in the order it was created. This Search function is [range-compatible](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range).
-* **QC1** - This searches the QC1 values of each record. This Search function is [range-compatible](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range). The QC1 by default settings represents the number of proteins in the record, this can be changed in the [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings).
-* **Notes** - This searches for keywords in the recorded notes. Notes are added on the [Record Detail Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
-* **Description** - This searches keywords within the Description. (This is imported from the Raw File Uploader)
-* **Record Creator** - This narrows down the selection to a single user records
-* **Instrument Serial** - This searches for a specific Serial ID given by the machine used to collect data.
-* **Time from & Time up to** - This is used to search according to a specific time frame. To use this parameter put a start date in the "Time From" category and the end date in the "Time Up To" category. This will give you every record created between those set times.
+### Specific Search - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific record or to compare similar records.
+* **Record Name** - Search for keywords in the name of the record
+* **Project Name** - Search for keywords within the display name of the project (This is imported from the Raw File Uploader)
+* **Pk(Record Number)** - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a [range](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range).
+* **QC1** - Searches through the **QC1 value** of each record. Can be set as a [range](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range). The QC1 by default settings represents the number of proteins in the record, this can be changed in the [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings).
+* **Notes** - Searches for keywords in the recorded notes. Notes are added on the [Record Detail Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
+* **Description** - Searches keywords within the Description. (This is imported from the Raw File Uploader)
+* **Record Creator** - Only displays records created by a specific user.
+* **Instrument Serial** - Searches for a specific Serial ID given by the instrument that created the records data file. 
+* **Time from & Time up to** - Narrows display to only show records created between these two times.
 
-### JavaScript Search 
-This feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching. It is not labeled, It is located in the red box in [Figure 2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-2)
+### Secondary Search 
+After all of the parameters are set and a table is created this search function is used to narrow down the table quickly. It can be used to search data that is displayed on the table. It searches for data in specific organizations separated by spaces. 
+
+For example, let's say I'm searching for a QC1 of 2270, a QC2 of 1440, a QC3 of 10034, and a QC4 of 10084. To find this record the search would look like this:
+```
+2270 1440 10034 10084
+```
+In real situations, all data types might not be available. Fragments of data can be used too. knowing that the QC1 has a 27 and that the tool used was DIA NN Processor, the search can still be narrowed down
+```
+27 DIA NN Processor
+```
+
+If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-3)
 
 ### Using Custom parameters
 If there is a specific parameter that needs to be searched but there isn't a preset parameter to search, the **Custom parameter & Custom value** can be used to search for it. 
 
 In this example, we are looking for records that were created by the same instrument. In the Record Detail, the information looks like this:
 ```
-Instrument Serial Number(instrument_sn):EXRFSN40230
+SPE SN(spe_sn):30D
 ```
-To isolate just files created by this instrument set the **Custom parameter** to **instrument_sn** and the **Custom value** to **EXRFSN40230**. After clicking search only Records with the **instrument_sn** of **EXRFSN40230** will be displayed.
+To isolate just files created by this instrument set the **Custom parameter** to **spe_sn** and the **Custom value** to **30D**. After clicking search only Records with the **spe_sn** of **30D** will be displayed.
 
 ### Using a Range
 A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
