@@ -25,7 +25,7 @@ The **Records Page** is used to search and access specific record documents on t
 * **Time from & Time up to** - This is used to search according to a specific time frame. To use this parameter put a start date in the "Time From" category and the end date in the "Time Up To" category. This will give you every record created between those set times.
 
 ### JavaScript Search 
-- This feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching. It is not labeled, It is located in the red box in [Figure 2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-2)
+This feature is different from the rest of the search functions because it searches everything and looks for the input in every possible location. This is very useful for quick searches or if you don't know the name of the parameter you are searching. It is not labeled, It is located in the red box in [Figure 2](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-2)
 
 ### Using Custom parameters
 If there is a specific parameter that needs to be searched but there isn't a preset parameter to search, the **Custom parameter & Custom value** can be used to search for it. 
