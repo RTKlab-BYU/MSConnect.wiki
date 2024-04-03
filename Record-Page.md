@@ -2,16 +2,16 @@ The **Records Page** is used to search and access specific record documents on t
 
 ### Record Table - This table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
 * **Pk** - When a run is recorded it is given a Pk or Record Number in the order it was recorded. Clicking on this number will redirect you to the Record Detail page.
-* **Name** - The display name of this project
-* **Protein** - Represents the QC number 1, pulled information from the data processer
-* **Peptide** - Represents the QC number 2, pulled information from the data processer
-* **PSM** - Represents the QC number 3, pulled information from the data processer
-* **MS2** - Represents the QC number 4, pulled information from the data processer
-* **Tool** - Displays which processer was used to analyze the data
-* **File** - Clicking this downloads the file to your computer
-* **Acquisition** - When the record was first recorded 
-* **Creator** - Displays the user that created the record
-* **Notes** - Displays any notes recorded on the record
+* **Name** - Displays the name of the record
+* **Protein** - Displays the QC number 1, pulled information from the data processor. The name of this column can be changed in the settings page.
+* **Peptide** - Displays the QC number 2, pulled information from the data processor. The name of this column can be changed in the settings page.
+* **PSM** - Displays the QC number 3, pulled information from the data processor. The name of this column can be changed in the settings page.
+* **MS2** - Displays the QC number 4, pulled information from the data processor. The name of this column can be changed in the settings page.
+* **Tool** - Displays used to analyze the data.
+* **File** - Displays how big the records data file is. Clicking this downloads the file to your computer.
+* **Acquisition** - Displays when the record was first recorded in the database.
+* **Creator** - Displays the user that created the record.
+* **Notes** - Displays any notes recorded on the record.
 
 ### Specific Search - Several parameters can be used together to narrow down a search to a specific record or records.
 * **Record Name** - The name of the record (This can be changed in the record Detail)
