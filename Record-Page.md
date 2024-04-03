@@ -9,14 +9,14 @@ The **Records Page** is used to search and access specific record documents on t
 * **MS2** - Displays the QC number 4, pulled information from the data processor. The name of this column can be changed on the settings page.
 * **Tool** - Displays the tool used to analyze the data.
 * **File** - Displays how big the records data file is. Clicking this downloads the file to your computer.
-* **Acquisition** - Displays when the record was first recorded in the database.
+* **Acquisition** - Displays the time the inquisition was started. If no inquisition was made, displays when the record was first uploaded to the database.
 * **Creator** - Displays the user that created the record.
 * **Notes** - Displays any notes recorded on the record.
 
 ### Specific Search - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific record or to compare similar records.
 * **Record Name** - Search for keywords in the name of the record
 * **Project Name** - Search for keywords within the display name of the project (This is imported from the Raw File Uploader)
-* **Pk(Record Number)** - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a [range](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range).
+* **Pk(Record Number)** - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a [range](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Page/_edit#using-a-range).
 * **QC1** - Searches through the **QC1 value** of each record. Can be set as a [range](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#using-a-range). The QC1 by default settings represents the number of proteins in the record, this can be changed in the [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings).
 * **Notes** - Searches for keywords in the recorded notes. Notes are added on the [Record Detail Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
 * **Description** - Searches keywords within the Description. (This is imported from the Raw File Uploader)
