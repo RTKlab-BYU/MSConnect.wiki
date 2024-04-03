@@ -1,4 +1,4 @@
-The **Records Page** is used to search and access specific record documents on the MC Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded. At the bottom of the page, there is a table that displays the last 100 latest runs. 
+The **Records Page** is used to search and access specific record documents on the MS Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded. At the bottom of the page, there is a table that displays the 100 latest runs. 
 
 ### Record Table - The data table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
 * **Pk** - When a run is recorded it is given a Pk or Record Number in the order it was recorded. Clicking on this number will redirect you to the Record Detail page.
