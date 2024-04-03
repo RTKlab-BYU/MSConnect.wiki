@@ -7,7 +7,7 @@ The **Records Page** is used to search and access specific record documents on t
 * **Peptide** - Displays the QC number 2, pulled information from the data processor. The name of this column can be changed on the settings page.
 * **PSM** - Displays the QC number 3, pulled information from the data processor. The name of this column can be changed on the settings page.
 * **MS2** - Displays the QC number 4, pulled information from the data processor. The name of this column can be changed on the settings page.
-* **Tool** - Displays used to analyze the data.
+* **Tool** - Displays the tool used to analyze the data.
 * **File** - Displays how big the records data file is. Clicking this downloads the file to your computer.
 * **Acquisition** - Displays when the record was first recorded in the database.
 * **Creator** - Displays the user that created the record.
