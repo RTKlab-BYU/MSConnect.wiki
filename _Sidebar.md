@@ -9,7 +9,7 @@
    * [Dashboard Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Dashboard)
    * [Visualization Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Visualization)
    * [Processing Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing)
-   * [Records Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records)
+   * [Records Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Page)
    * [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings)
    * [Advanced Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
    * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/App-Center)
