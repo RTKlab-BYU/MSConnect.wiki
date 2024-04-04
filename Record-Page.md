@@ -1,4 +1,4 @@
-The **Records Page** is used to search and access specific record documents on the MS Connect Platform. Multiple search parameters can be used together to pinpoint specific records. Record details can then be reviewed or the original file can be downloaded. At the bottom of the page, there is a table that displays the 100 latest runs. 
+The **Records Page** is used to search and access specific record documents on the MS Connect Platform. Search parameters and the Secondary Search Function can be used together to pinpoint specific records. Record details can then be opened and read or the original file can be downloaded. At the bottom of the page, there is a table that displays the 100 latest runs. 
 
 ### Record Table - The data table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
 * **Pk** - When a run is recorded it is given a Pk or Record Number in the order it was recorded. Clicking on this number will redirect you to the Record Detail page.
@@ -25,18 +25,14 @@ The **Records Page** is used to search and access specific record documents on t
 * **Time from & Time up to** - Narrows display to only show records created between these two times.
 
 ### Secondary Search 
-After all of the parameters are set and a table is created this search function is used to narrow down the table quickly. It can be used to search data that is displayed on the table. It searches for data in specific organizations separated by spaces. 
+While the parameters above are used for organizing the table to specific details
 
-For example, let's say I'm searching for a QC1 of 2270, a QC2 of 1440, a QC3 of 10034, and a QC4 of 10084. To find this record the search would look like this:
+For example, The record in question is knows to have a peptide count of 1920 and the acquisition is known to of been made on April 4th. In this case multiple data types can be searched for as long as they are separated by a space. This is how it would look
 ```
-2270 1440 10034 10084
-```
-In real situations, all data types might not be available. Fragments of data can be used too. knowing that the QC1 has a 27 and that the tool used was DIA NN Processor, the search can still be narrowed down
-```
-27 DIA NN Processor
+1920 Apr-04
 ```
 
-If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-3)
+If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-3) along with an example of how it can be used.
 
 ### Using Custom parameters
 If there is a specific parameter that needs to be searched but there isn't a preset parameter to search, the **Custom parameter & Custom value** can be used to search for it. 
