@@ -60,6 +60,21 @@ Third, is used to search from the parameter to infinity. This is done by inserti
 ```
 
 ### Example Search
+For this example the search will be done through the Kelly Lab At BYU's data base. 
+
+If the record creator is known this is the best 
+
+It is known that the record in question was created in February or early March 01
+
+set **Time from** to 02/01/2024 
+
+set **Time Up To** to 03/16/2024 
+
+I know that the number of proteins is in the 700s and the peptides
+
+set **QC1 Range** to 700-800
+
+
 
 ## Figure 1
 A screenshot of the Records Page when opening it after records have been uploaded to the database.
