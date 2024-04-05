@@ -25,7 +25,7 @@ The **Records Page** is used to search and access specific record documents on t
 * **Time from & Time up to** - Narrows display to only show records created between these two times.
 
 ### Secondary Search 
-While the parameters above are used for organizing the table to specific details
+While the parameters above are used for organizing the table to specific details, this search function is used to modify and search through the created table itself. To use simply type the line of text that is on the table into the box. Multiple different lines can be used as long as they are separated by a space. 
 
 For example, The record in question is knows to have a peptide count of 1920 and the acquisition is known to of been made on April 4th. In this case multiple data types can be searched for as long as they are separated by a space. This is how it would look
 ```
@@ -60,19 +60,23 @@ Third, is used to search from the parameter to infinity. This is done by inserti
 ```
 
 ### Example Search
-For this example the search will be done through the Kelly Lab At BYU's data base. 
+First, set the User search parameter to the believed record creator. (This is the only setting the program will not ignore)
 
-If the record creator is known this is the best 
+Second, use the limited information available on the record to narrow down the search
 
-It is known that the record in question was created in February or early March 01
+It is known that the record in question was created in February or early March 01. 
 
 set **Time from** to 02/01/2024 
 
 set **Time Up To** to 03/16/2024 
 
-I know that the number of proteins is in the 700s and the peptides
+It is known that the number of proteins is in the 700s and the peptides are about 1200
 
 set **QC1 Range** to 700-800
+
+Use the Secondary search and input 12
+
+Now every record acquisitioned between 02/01/2024 and 03/16/2024, with a protein count between 700-800, and with the number 12 present on the table is present. To make the search easier, go to the peptide column and click on it to organized the list based on peptides. Scroll down until in the 1200s. The record should be present.
 
 
 
