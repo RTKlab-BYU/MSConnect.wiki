@@ -57,7 +57,7 @@ While the parameters above are used for organizing the table to specific details
 
 For example, The record in question is knows to have a peptide count of 1920 and the acquisition is known to of been made on April 4th. In this case multiple data types can be searched for as long as they are separated by a space. This is how it would look
 ```
-1920 Apr-04
+1920 Apr-04 
 ```
 
 If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-3) along with an example of how it can be used.
