@@ -19,7 +19,7 @@ To access the records Detail page Click on the Pk value displayed on the records
 * **QC Data** is data that is recorded after the record is run through a processor. By default QC number1 is protein, QC number2 is peptide, QC number3 is PSM, and QC number4 is MS2. This is dependent on the type of data file that is being run. The QC time is when the data has been published.
 * **Acquisition Start Time** is when the file was uploaded and started Processing
 * **Instrument Serial Number** is a serial ID that is given based on the machine the data was collected from. 
-* **SPE SN** is... I Don't know yet
+* **SPE SN** The serial number created by the uploader
 * **All Storage links** display where this record is stored in the storage. If you change the **Run Name**, save, and run "Update File name" it will change the name of the file
 * **Comments** is a section where notes can be taken and stored about the data
 * **Add Attachments** is a section that allows for any file type to be uploaded. This is important if you store data on a document and want to store it with the record.
