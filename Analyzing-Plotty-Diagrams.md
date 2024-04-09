@@ -1,18 +1,36 @@
+Plotty Diagrams are used by MS connect to show .raw files in a simple way. It has three different graphs that a user can change between. The graphs can also be overlayed over each other for quick and easy data comparison. 
 
-
-There is an X-axis and a Y-axis. The X-axis represents time in minutes. The Y-axis is dependent on which graph is being viewed.
+### Graph Types
+There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-axis is dependent on which graph is being viewed.
    - Base ion Chromatogram (BIC) uses the Ion Intensity / Ab Y-axis
    - Total Ion Chromatogram (TIC) uses the Ion Intensity / Ab Y-axis
-   - MS2 Injection Time uses the Injection Time /ms Y-axis
+   - MS2 Injection Time uses the Injection Time / ms Y-axis
 
-**Tools**
-- Download ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1fbbd12a-7d54-46cb-a77e-c4dbe58aa059)
-- Zoom in 
-![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/29ae4a85-afd2-44dd-a7c1-c607217814a1)
-- Pan 
-![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/08508083-f20f-4c7c-b40d-1329e672624a)
-- Zoom in ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/7e523be3-760b-407e-bffc-20c8f08f2014)
-- zoom out ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2673808d-399f-40d8-8ad0-202fe4137e62)
-- Auto scale ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/9b4c4c61-826f-4e77-ab8e-566cdb1a6d35)
-- Reset axis ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/857a4b17-919f-4891-8c4e-4e3201ff2020)
-- Graph provider link ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/447f0816-9ef1-40f9-ae78-1144f7767f40)
+### Tool Bar
+- **Download** - Downloads the plotty graph to the computer
+- **Zoom** - press with the left click and drag to create a square that will become the new frame of reference.
+- **Pan** - Allows user to move the graph around by holding lift click and moving the mouse
+- **Zoom in** - zooms in entire graph based on center point of the screen
+- **zoom out** - zooms out entire graph based on center point of the screen
+- **Auto scale** - Will fit the graph to the screen perfectly
+- **Reset axis** - Will fit the graph to the screen perfectly
+- **Graph provider link** - Takes user to the plotty websight
+
+
+### Figure 1 Plotty Toolbar
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/5496148b-99bf-4c0f-bec8-17a868c8ba73)
+
+### Figure 2 BIC Graph
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3558461b-2f46-4da0-9b93-438b45044289)
+
+### Figure 3 TIC Graph
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/78417706-709c-420c-b176-fec3e15442fb)
+
+### Figure 4 MS2 Injection Time
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/78b7c8e4-e664-41a3-aa01-41e226477a85)
+
+### Figure 5 BIC and TIC Graph Overlay
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/a025ed3c-72d1-4f49-8403-efd171a802a3)
+
+### Figure 6 BIG, TIC, and MS2 Injection Time Graph overlay
+![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/528ef0c8-9ffe-4da4-974c-6d50f44971c6)
