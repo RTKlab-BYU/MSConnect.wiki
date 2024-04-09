@@ -25,4 +25,4 @@
 * [FAQ](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/FAQ)
 * [Troubleshootings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings)
 * [Creating Processer Presets](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Creating-a-Automatic-QC-Setting-Preset)
-* [Analyzing a Plotty Diagram]()
+* [Analyzing a Plotty Diagram](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Plotty-Diagrams)
