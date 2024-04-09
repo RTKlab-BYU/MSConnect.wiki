@@ -1,6 +1,6 @@
 The **Records Page** is used to search and access specific record documents on the MS Connect Platform. Search parameters and the Secondary Search Function can be used together to pinpoint specific records. Record details can then be opened and read or the original file can be downloaded. At the bottom of the page, there is a table that displays the 100 latest runs. 
 
-### Record Table - The data table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
+### 1. Record Table - The data table displays the last 100 runs recorded in the system. This table will change according to the parameters set.
 * **Pk** - When a run is recorded it is given a Pk or Record Number in the order it was recorded. Clicking on this number will redirect you to the Record Detail page.
 * **Name** - Displays the name of the record
 * **Protein** - Displays the QC number 1, pulled information from the data processor. The name of this column can be changed on the settings page.
@@ -13,7 +13,7 @@ The **Records Page** is used to search and access specific record documents on t
 * **Creator** - Displays the user that created the record.
 * **Notes** - Displays any notes recorded on the record.
 
-### Specific Search - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific record or to compare similar records.
+### 2. Specific Search - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific record or to compare similar records.
 * **Record Name** - Search for keywords in the name of the record
 * **Project Name** - Search for keywords within the display name of the project (This is imported from the Raw File Uploader)
 * **Pk(Record Number)** - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a [range](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Page/_edit#using-a-range).
@@ -24,7 +24,35 @@ The **Records Page** is used to search and access specific record documents on t
 * **Instrument Serial** - Searches for a specific Serial ID given by the instrument that created the records data file. 
 * **Time from & Time up to** - Narrows display to only show records created between these two times.
 
-### Secondary Search 
+   #### 2.A Using Custom parameters
+   If there is a specific parameter that needs to be searched but there isn't a preset parameter to search, the **Custom parameter & Custom value** can 
+   be used to search for it. 
+
+   In this example, we are looking for records that were created by the same instrument. In the Record Detail, the information looks like this:
+   ```
+   SPE SN(spe_sn):30D
+   ```
+   To isolate just files created by this instrument set the **Custom parameter** to **spe_sn** and the **Custom value** to **30D**. After clicking search 
+   only Records with the **spe_sn** of **30D** will be displayed.
+
+   #### 2.B Using a Range
+   A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
+
+   It can be used in three different ways. First, parameter to parameter. This is done by first inserting your smaller parameter followed by a hyphen and 
+   the bigger parameter.
+   ```
+   300-500
+   ```
+   Second, is used to search from 0 to the parameter. This is done by inserting a hyphen followed by the parameter.
+   ```
+   -500
+   ```
+   Third, is used to search from the parameter to infinity. This is done by inserting the parameter.
+   ```
+   500
+   ```
+
+### 3. Secondary Search 
 While the parameters above are used for organizing the table to specific details, this search function is used to modify and search through the created table itself. To use simply type the line of text that is on the table into the box. Multiple different lines can be used as long as they are separated by a space. 
 
 For example, The record in question is knows to have a peptide count of 1920 and the acquisition is known to of been made on April 4th. In this case multiple data types can be searched for as long as they are separated by a space. This is how it would look
@@ -34,32 +62,7 @@ For example, The record in question is knows to have a peptide count of 1920 and
 
 If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-3) along with an example of how it can be used.
 
-### Using Custom parameters
-If there is a specific parameter that needs to be searched but there isn't a preset parameter to search, the **Custom parameter & Custom value** can be used to search for it. 
-
-In this example, we are looking for records that were created by the same instrument. In the Record Detail, the information looks like this:
-```
-SPE SN(spe_sn):30D
-```
-To isolate just files created by this instrument set the **Custom parameter** to **spe_sn** and the **Custom value** to **30D**. After clicking search only Records with the **spe_sn** of **30D** will be displayed.
-
-### Using a Range
-A range is used when looking for a group of records or for narrowing down a search to specific parameters. 
-
-It can be used in three different ways. First, parameter to parameter. This is done by first inserting your smaller parameter followed by a hyphen and the bigger parameter.
-```
-300-500
-```
-Second, is used to search from 0 to the parameter. This is done by inserting a hyphen followed by the parameter.
-```
--500
-```
-Third, is used to search from the parameter to infinity. This is done by inserting the parameter.
-```
-500
-```
-
-### Example Search
+### 4. Search Example
 First, set the User search parameter to the believed record creator. (This is the only setting the program will not ignore)
 
 Second, use the limited information available on the record to narrow down the search
