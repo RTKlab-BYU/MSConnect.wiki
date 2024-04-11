@@ -1,10 +1,4 @@
-This page displays important data related to the selected file. In the Records tab, this is the Data that is searched to assist in finding records. All important data relating to a file is recorded here.
-
-Accessing a record detail.
-- Every uploaded file has a record detail.
-- You can search for a record detail on the [Records]() Page
-
-To access the records Detail page Click on the Pk value displayed on the records tab.
+For every record recorded in MS Connect, a Record Detail page is made. Detail pages displays display this data in an easy-to-access way. A Record Detail can be accessed by clicking the Pk value on the table in the View Records Page. 
 
 ## Information
 * **Run ID** is a numerical value assigned to each record in the order that they were recorded
