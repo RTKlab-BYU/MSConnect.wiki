@@ -1,4 +1,4 @@
-For every record recorded in MS Connect, a Record Detail page is made. Detail pages displays display this data in an easy-to-access way. A Record Detail can be accessed by clicking the Pk value on the table in the View Records Page. The page is organized into two columns to compact the data and make it easier to read. If the record is for an individual .raw file then an interactive plotty chart will be provided.
+For every record recorded in MS Connect, a Record Detail page is made. Detail pages displays this data in an easy-to-access way. A Record Detail can be accessed by clicking the Pk value on the table in the View Records Page. The page is organized into two columns to compact the data and make it easier to read. If the record is for an individual .raw file then an interactive plotty chart will be provided.
 
 The functions of this page include
 - modify the record detail's Description
