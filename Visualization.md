@@ -1,7 +1,7 @@
 This page displays a collection of tools that can be used to visualize data. When first installed the Visualization tab will look like this. To install visualization tools click the "Get More" button, this will take you to the [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Understanding-MS-Connect#app-center) page.
 
 ### Visualization Methods
-**Peptides vs Time** - used to overlay two records. Provide the two record names and click Compare to display a graph that overlays the two records on top of each other. An example of this can be seen in **Figure 2**
+* **Peptides vs Time** - used to overlay two records. Provide the two record names and click Compare to display a graph that overlays the two records on top of each other. An example of this can be seen in **Figure 2**
 
 ### Future Visualization Methods
 * **Single Cell workflow (RTK)** - Generates error 404
