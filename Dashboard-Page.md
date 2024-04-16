@@ -1,6 +1,6 @@
-The Dashboard is the first thing a user is greeted with after logging in. The dashboard's main function is to display data, it uses graphs, pie charts, and text to do so.
+The Dashboard is the first thing a user is greeted with after logging in. The dashboard's main function is to display data, it uses graphs, pie charts, and text to do so. Storage availability, storage usage, and logistic information are displayed. With this page admins and users alike will be able to know if there is something wrong with MS Connect or if the storage is full.
 
-### Important information
+### Displayed information
 - Pie charts are provided that display important storage information.
 - Hours since the last restart
 - Number of runs recorded
