@@ -5,8 +5,8 @@
 * [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
 
 ### Website Pages
-   * [Page Organization]()
-   * [Dashboard Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Dashboard)
+   * [Page Organization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Page-Organization)
+   * [Dashboard Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Dashboard-Page)
    * [Visualization Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Visualization)
    * [Processing Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing)
    * [Records Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Page)
