@@ -99,6 +99,7 @@ A screenshot of the Records Page, the red box shows where the secondary search f
 
 ![311048074-8773a5fa-c310-472f-a3dc-35035bd84b93](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/fce40f8f-3579-4c88-9753-6b9d72a80b13)
 
-A Screenshot of the secondary search in use. In this case, the information provided is that there are 2936 proteins and the acquisition was done on April 4th
+A Screenshot of the secondary search in use. In this case, the information provided is that the run was done with extra withdraw and that the date recorded was March 5th
 
-![Screenshot 2024-04-04 141251](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/732ae34d-9eb5-4c80-a120-7627522cdb38)
+![Untitled](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/d195fdb2-39c1-4de4-98d5-f337fce4828a)
+
