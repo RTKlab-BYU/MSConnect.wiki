@@ -1,4 +1,4 @@
-**Installing the application on Linux is recommended over Windows due to an easier installation process and better performance. Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview). While it is recommended, it is not required**
+**Installing the application on Linux (Operation System, OS) is recommended over Windows due to an easier installation process and better performance. Ubuntu Desktop is user-friendly and not significantly different from Windows. Here is a guide on [How to install Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview). While it is recommended, it is not required**
 # Installation in Three Steps:
 
 1. **Install Docker Compose following the [Official guide](https://docs.docker.com/compose/install/).**
@@ -18,7 +18,7 @@
            The format for specifying storage locations differs based on your operating system. For Windows hosts, the format is /d/docker/primary_storage, which corresponds to the location d:/docker/primary_raw. Linux, on the other hand, uses its native format, /user/xxx/documents/primary_raw.
 
            You can configure up to four storage locations(primary_storage, secondary_storage, remote_storage, offline_storage) for use in the app. If you're not using all of them, you can either comment out the unused ones using "#" or point them to an empty folder (recommended for easy future expansion). The naming conventions for storage locations, such as "remote_storage," do not need to be taken literally. For instance, "remote_storage" does not necessarily have to point to a remote folder. These are default names and can point to any location based on your preference and requirements. [Finished example](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation_screenshoots#point-the-setting-in-the-configure-file-to-these-foldersdrivers)
-         * (Optional, only for advanced users) Only modify other sections as needed (only for advanced users)
+         * (Optional, only for advanced users) Only modify other sections as needed
     * Configure .django_secrets.env(optional):
          * You have the ability to configure certain parameters used within the Django app, such as time zone, debug mode, email server, Jupyter password, among others. These parameters can be adjusted based on your specific needs. If you're not sure what to set, you can leave them as their default values, or configure them as their names suggest. It's important to ensure that any changes you make align with your system settings and operational requirements.
 
