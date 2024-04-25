@@ -20,7 +20,7 @@ The functions of this page include
 * **Column SN** - Describes information about the column.
 * **Deletes after 3 Months/Temp data** - If set to yes, the record will be removed from the database after 3 months.
 * **Upload Time** - The time when the record was uploaded
-* **Interactive Graph** - An interactive graph users can use to visualize the data. How to read and interact with the graph is explained in the [Analyzing Interactive Graphs Diagrams Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Interactive-Graphs-Diagrams).
+* **Interactive Graph** - An interactive graph users can use to visualize the data. How to read and interact with the graph is explained in the [Analyzing Interactive Graphs Diagrams Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Interactive-Graphs).
 * **Type Notes here** - Notes about the record can be written and saved here.
 * **Save updates** - Saves all changes made to the Record Detail.
 * **Compare** - Insert a run ID to be compared and click compare to display the two Graphs overlayed over each other.
