@@ -25,8 +25,8 @@ If you encounter any errors, refer to the [troubleshooting page](https://github.
 
 
 What's Next? 
-* [How to Navigate through the app](),
-* [How to upload your raw file]()
-* [How to set up automated processing]()
+* [How to Navigate through the app](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Page-Organization),
+* [How to upload your raw file](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki)
+* [How to set up automated processing](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/How-to-set-up-Auto%E2%80%90Uploading)
 
 
