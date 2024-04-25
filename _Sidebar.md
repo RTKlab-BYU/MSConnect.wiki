@@ -19,7 +19,7 @@
 
 ### Advanced Functions
 * [Troubleshootings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings)
-* [Analyzing Interactive Graphs](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Interactive-Graph)
+* [Analyzing Interactive Graphs](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Interactive-Graphs)
 * [Creating Processer Presets](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Creating-a-Automatic-QC-Setting-Preset)
 * [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
 * [Processing Nodes and visualization Nodes](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node)
