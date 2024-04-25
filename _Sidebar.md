@@ -1,7 +1,7 @@
 ### [Overview of Application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
 
 ### Installation Guides
-* [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-install)
+* [How to install](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Installation)
 * [How to access the application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-access-the-application)
 
 ### Website Pages
