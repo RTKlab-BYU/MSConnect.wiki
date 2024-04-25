@@ -4,7 +4,7 @@ Interactive Graphs are used by MS connect to show .raw files in a simple way. It
 There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-axis is dependent on which graph is being viewed.
    - Base ion Chromatogram (BIC) uses the Ion Intensity / Ab Y-axis
    - Total Ion Chromatogram (TIC) uses the Ion Intensity / Ab Y-axis
-   - MS2 Injection Time uses the Injection Time / ms Y-axis
+   - MS2 Injection Time uses the Injection Time / ms Y-axis. This is only displayed if it is a Thermo Orbitrap system.
 
 ### Tool Bar
 - **Download** - Downloads the Interactive Graph to the computer
@@ -20,10 +20,10 @@ There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-a
 ### Figure 1: Interactive Graph Toolbar
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/5496148b-99bf-4c0f-bec8-17a868c8ba73)
 
-### Figure 2: BIC Graph
+### Figure 2: Base ion Chromatogram Graph
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3558461b-2f46-4da0-9b93-438b45044289)
 
-### Figure 3: TIC Graph
+### Figure 3: Total Ion Chromatogram Graph
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/78417706-709c-420c-b176-fec3e15442fb)
 
 ### Figure 4: MS2 Injection Time
