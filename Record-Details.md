@@ -20,10 +20,10 @@ The functions of this page include
 * **Column SN** - Describes information about the column.
 * **Deletes after 3 Months/Temp data** - If set to yes, the record will be removed from the database after 3 months.
 * **Upload Time** - The time when the record was uploaded
-* **Plotly Chart** - An interactive graph users can use to visualize the data. How to read and interact with the graph is explained in the [Analyzing plotly Diagrams Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Plotty-Diagrams).
+* **Interactive Graph** - An interactive graph users can use to visualize the data. How to read and interact with the graph is explained in the [Analyzing Interactive Graphs Diagrams Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Interactive-Graphs-Diagrams).
 * **Type Notes here** - Notes about the record can be written and saved here.
 * **Save updates** - Saves all changes made to the Record Detail.
-* **Compare** - Insert a run ID to be compared and click compare to display the two plottly graphs overlayed over each other.
+* **Compare** - Insert a run ID to be compared and click compare to display the two Graphs overlayed over each other.
 
 ### Right Column
 * **Run Name** - The name of this specific record data file.
@@ -45,5 +45,5 @@ The functions of this page include
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1af60010-5de3-4be5-9efe-3fa692984b1c)
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/2502811a-2866-40f1-a19e-a32458876276)
 
-### Figure 2: Ployly Graph, an example of what the graph looks like
+### Figure 2: Interactive Graph, an example of what the graph looks like
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3875f6b0-8d1c-4330-96eb-b1f2317a297a)
