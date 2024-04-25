@@ -1,4 +1,4 @@
-Plotty Diagrams are used by MS connect to show .raw files in a simple way. It has three different graphs that a user can change between. The graphs can also be overlayed over each other for quick and easy data comparison. 
+Interactive Graphs are used by MS connect to show .raw files in a simple way. It has three different graphs that a user can change between. The graphs can also be overlayed over each other for quick and easy data comparison. 
 
 ### Graph Types
 There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-axis is dependent on which graph is being viewed.
@@ -7,17 +7,17 @@ There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-a
    - MS2 Injection Time uses the Injection Time / ms Y-axis
 
 ### Tool Bar
-- **Download** - Downloads the plotty graph to the computer
+- **Download** - Downloads the Interactive Graph to the computer
 - **Zoom** - press with the left click and drag to create a square that will become the new frame of reference.
-- **Pan** - Allows user to move the graph around by holding lift click and moving the mouse
-- **Zoom in** - zooms in entire graph based on center point of the screen
-- **zoom out** - zooms out entire graph based on center point of the screen
+- **Pan** - Allows the user to move the graph around by holding lift click and moving the mouse
+- **Zoom in** - zooms in entire graph based on the center point of the screen
+- **zoom out** - zooms out the entire graph based on the center point of the screen
 - **Auto scale** - Will fit the graph to the screen perfectly
 - **Reset axis** - Will fit the graph to the screen perfectly
-- **Graph provider link** - Takes user to the plotty websight
+- **Graph provider link** - Takes user to the Interactive Graph website
 
 
-### Figure 1: Plotty Toolbar
+### Figure 1: Interactive Graph Toolbar
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/5496148b-99bf-4c0f-bec8-17a868c8ba73)
 
 ### Figure 2: BIC Graph
