@@ -10,13 +10,13 @@ Generic Account - standard user account, intended for database searching. Unless
 Username: search_worker   Password: searchadmin
 ```
 ### Access the app
-The application can be accessed locally (on the same machine) or through the internet
+there are two ways to access the application, It can be accessed on the device that it was installed on or it can be accessed over the internet.
 
 * **Accessing the application locally**
      After installation, it's a good idea to first access the application locally to ensure proper installation. Users can access locally (on the same installed system) by typing ["localhost"](http://localhost/) into your browser's address bar. A login screen should appear, then you can use the above default admin account or create a new account to access the application.
    
 * **Accessing the application through the network**
-     The difference between accessing through the network and locally is instead of putting the localhost in the browser's address bar, you need to put the IP address of the server (where the application is installed. You can find the IP address of a PC through these links, [Windows IP address](https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9), [Linux IP address](https://www.abstractapi.com/guides/linux-get-ip-address), [Mac IP address](https://www.wikihow.com/Find-Your-IP-Address-on-a-Mac)
+     Instead of putting the localhost in the browser's address bar, you need to put the IP address of the server (where the application is installed. Find the IP address of a PC through, [Windows IP address](https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9), [Linux IP address](https://www.abstractapi.com/guides/linux-get-ip-address), [Mac IP address](https://www.wikihow.com/Find-Your-IP-Address-on-a-Mac)
 
 If you encounter any errors, refer to the [troubleshooting page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings) for potential solutions and advice.
 
