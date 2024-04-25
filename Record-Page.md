@@ -60,7 +60,7 @@ For example, The record in question is knows to have a peptide count of 1920 and
 1920 Apr-04 extra_withdraw
 ```
 
-If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Records/_edit#figure-3) along with an example of how it can be used.
+If struggling to find the tool, it is displayed in [Figure 3](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Page#figure-3) along with an example of how it can be used.
 
 ### 4. Search Example
 First, set the User search parameter to the believed record creator. (This is the only setting the program will not ignore)
