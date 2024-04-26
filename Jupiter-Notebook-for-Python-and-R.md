@@ -1,1 +1,0 @@
-Jupiter Notebook for Python and R
