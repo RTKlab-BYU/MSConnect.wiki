@@ -20,7 +20,7 @@ There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-a
 ### Figure 1: Interactive Graph Toolbar
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/5496148b-99bf-4c0f-bec8-17a868c8ba73)
 
-### Figure 2: Base ion Chromatogram Graph
+### Figure 2: Base Ion Chromatogram Graph
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/3558461b-2f46-4da0-9b93-438b45044289)
 
 ### Figure 3: Total Ion Chromatogram Graph
@@ -29,8 +29,8 @@ There is an X-axis and 2 Y-axis'. The X-axis represents time in minutes. The Y-a
 ### Figure 4: MS2 Injection Time
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/78b7c8e4-e664-41a3-aa01-41e226477a85)
 
-### Figure 5: BIC and TIC Graph Overlay
+### Figure 5: Base ion Chromatogram and Total Ion Chromatogram Graph Overlay
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/a025ed3c-72d1-4f49-8403-efd171a802a3)
 
-### Figure 6: BIG, TIC, and MS2 Injection Time Graph overlay
+### Figure 6: Base Ion Chromatogram, Total Ion Chromatogram, and MS2 Injection Time Graph overlay
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/528ef0c8-9ffe-4da4-974c-6d50f44971c6)
