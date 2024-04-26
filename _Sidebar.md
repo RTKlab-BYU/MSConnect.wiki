@@ -13,7 +13,7 @@
       * [Record Detail page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
    * [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings-Page)
       * [Advanced System Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-System-Settings)
-   * [Advanced Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
+   * [Advanced Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-Page)
    * [App Center](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/App-Center)
    * [Django Admin Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Django-Admin-Page)
 
