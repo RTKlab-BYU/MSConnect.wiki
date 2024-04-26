@@ -21,7 +21,7 @@
 * [Troubleshootings](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Troubleshootings)
 * [Analyzing Interactive Graphs](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Analyzing-Interactive-Graphs)
 * [Creating Processer Presets](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Creating-a-Automatic-QC-Setting-Preset)
-* [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
+* [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-Page)
 * [Processing Nodes and visualization Nodes](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node)
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
 * [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
