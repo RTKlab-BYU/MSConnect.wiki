@@ -26,7 +26,7 @@ What's Next?
 * [How to upload your raw file](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki)
 * [How to set up automated processing](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki/How-to-set-up-Auto%E2%80%90Uploading)
 
-### Figure 1: What the website should look like after being properly installed.
+### Figure 1: What the website looks like after being properly installed.
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/77813931/418ba6d7-1bf1-450d-bcdd-c88c0f87eb65)
  
 
