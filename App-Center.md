@@ -16,7 +16,7 @@ This page is used to download and install the processing and visualization apps 
 
 Now the app will be present in the processing or visualization tab. You can disable and uninstall through a similar process.
 
-Figure 1:
+### Figure 1: How the page looks 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/09ace1e6-da77-4733-a190-fd809bf3cb47)
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/e155e1d9-53cf-4295-85d4-8b522550c782)
@@ -26,4 +26,4 @@ Figure 1:
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/950b8500-034d-4ffe-942b-acefdbe946ab)
 
 
-Figure 2:
+### Figure 2:
