@@ -7,7 +7,7 @@
 ### Website Pages
    * [Page Organization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Page-Organization)
    * [Dashboard Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Dashboard-Page)
-   * [Visualization Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Visualization)
+   * [Visualization Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Visualization-Page)
    * [Processing Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing)
    * [Records Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Page)
       * [Record Detail page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
