@@ -8,15 +8,23 @@ Users - used to give each user-specific permissions to use on the program
 
 ### File Manager
 This is where files are modified
-Data Analysis queues - 
-File Storages - For each file uploaded to MS Connect 
-Processing apps - A setting is added for each processor installed on the program. Clicking on a ProcessingApp object
-Sample Records - 
-Saved Visualizations - 
-System Settings - Holds settings settings from the Advanced System Settings page.
-user Settings - results in error
-Visualization Apps - There is a "visualization apps" setting for each visualization tool. A visualizationApp object holds the settings for each individual visualization tool.
-Worker Status - 
+**Data Analysis queues**
+ - 
+**File Storages** - For each file uploaded to MS Connect 
+
+**Processing apps** - A setting is added for each processor installed on the program. Clicking on a ProcessingApp object
+
+**Sample Records** - 
+
+**Saved Visualizations** - 
+
+**System Settings** - Holds settings settings from the Advanced System Settings page.
+
+**user Settings** - results in error
+
+**Visualization Apps** - There is a "visualization apps" setting for each visualization tool. A visualizationApp object holds the settings for each individual visualization tool.
+
+**Worker Status** - 
 
 
 
