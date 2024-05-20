@@ -1,35 +1,22 @@
 ### How to Access
+To access the Django admin page click on the help tab. Click on the Admin link to be moved to the admin page.
 
-## Authentication and Authorization
+### Authentication and Authorization 
+These settings provide permissions for the users. The group setting is used to group permissions. A user can be added to a group to receive those permissions.
+Groups - groups are used to give permissions to users
+Users - used to give each user-specific permissions to use on the program
 
-### Groups
-
-
-### Users
-
-## File Manager
-
-### Data Analysis queues
-
-### File Storages
-
-### Processing apps
-
-
-### Sample Records
-
-### Saved Visualizations
-
-### System Settings
-k
-
-### user Settings
-![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/1ad33cb9-1053-4e45-bb65-fe0255289443)
-
-
-### Visualization Apps
-
-### Worker Status
+### File Manager
+This is where files are modified
+Data Analysis queues - 
+File Storages - 
+Processing apps - A setting is added for each processor installed on the program. Clicking on a ProcessingApp object
+Sample Records - 
+Saved Visualizations - 
+System Settings - 
+user Settings - results in error
+Visualization Apps - 
+Worker Status - 
 
 
 
