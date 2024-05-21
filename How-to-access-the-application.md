@@ -1,4 +1,4 @@
-### Gaining Access
+### 1. Gaining Access
 By default, there are two accounts created preinstalled with the software.
 
 Admin Account - intended for application management. It's recommended to change the password for this account via the admin site (under help/admin) once the application is deployed.
@@ -9,7 +9,7 @@ Generic Account - standard user account, intended for database searching. Unless
 ```
 Username: search_worker   Password: searchadmin
 ```
-### Access the app
+### 2. Access the app
 there are two ways to access the application, It can be accessed on the device that it was installed on or it can be accessed over the internet.
 
 * **Accessing the application locally**
