@@ -20,8 +20,8 @@ Now your server should be functional. If you run into any errors see the [Troubl
 
    For Windows systems, Docker Desktop must be manually started. You can do this by clicking the Docker Desktop icon, which allows the application to run in the background.  
 
-Configuring .django_secrets.env_example
--
+### 3. Configuring .django_secrets.env_example
+
 Rename .django_secrets.env_example to .django_secrets.env (don't forget the "." at the beginning of the file name, only delete the "_example" part).
 
 You can configure certain parameters used within the Django app, such as time zone, debug mode, email server, and Jupyter password. These parameters can be adjusted based on your specific needs. If you're not sure what to set, you can leave them as their default values, or configure them as their names suggest. It's important to ensure that any changes you make align with your system settings and operational requirements.
