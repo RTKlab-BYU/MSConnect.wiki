@@ -2,7 +2,7 @@ MS Connect is organized into 8 different Tabs that each take the user to a diffe
 
 The main function of MS Connect is to take data and assist in the processing and visualization portions of the program. With each page comes a specific function. 
 
-### The eight connection tabs of MS Connect
+### 1. The eight connection tabs of MS Connect
 
 **[Dashboard](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Dashboard-Page)** - Display of Storage and user information
 
@@ -20,7 +20,7 @@ The main function of MS Connect is to take data and assist in the processing and
 
 **Help** - Hub for other links
 
-### Help Links
+### 2. Help Links
 - **Signup for new account** - Reroutes the user to the Registration page
 - **Admin** - Reroutes the user to the Django Admin page
 - **Django Logs** - Reroutes the user to the Logs page, if the user is an admin
