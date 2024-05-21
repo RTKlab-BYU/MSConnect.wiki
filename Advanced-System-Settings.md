@@ -15,14 +15,13 @@ In the Auto-Backup there are 5 options; Hourly, Daily, Weekly, Monthly, and None
 if Hourly is selected and hour is set to 43, every 43 minutes a backup will be created.
 
 **5. System/Supplements File Backup And Restore Option**
-This is where 
+This is where
 
 **6. Backup Management**
 
 
 **7. Update Program**
 Clicking "Update To Latest" searches for an update for the program and installs it.
-
 
 ### Figure 1 - An example of how this page looks
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/206fd620-bf4c-4452-9424-8809abb8691f)
