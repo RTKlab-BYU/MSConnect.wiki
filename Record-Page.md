@@ -83,19 +83,16 @@ Now every record acquisitioned between 02/01/2024 and 03/16/2024, with a protein
 
 
 
-## Figure 1
-A screenshot of the Records Page when opening it after records have been uploaded to the database.
+## Figure 1: A screenshot of the Records Page when opening it after records have been uploaded to the database.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/8773a5fa-c310-472f-a3dc-35035bd84b93)
 
-## Figure 2
-A screenshot of the table that is displayed at the bottom of the record Page.
+## Figure 2: A screenshot of the table that is displayed at the bottom of the record Page.
 
 ![image](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/6ead508f-cae0-499f-b671-81749dd160e0)
 
 
-## Figure 3
-A screenshot of the Records Page, the red box shows where the secondary search function is.
+## Figure 3: A screenshot of the Records Page, the red box shows where the secondary search function is.
 
 ![311048074-8773a5fa-c310-472f-a3dc-35035bd84b93](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/assets/94769317/fce40f8f-3579-4c88-9753-6b9d72a80b13)
 
