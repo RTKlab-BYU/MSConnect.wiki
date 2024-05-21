@@ -10,10 +10,12 @@ The backup setting backups the Database, Raw Files, and Processed Files. There a
 To prevent an overabundance of data the auto-purge setting deletes data after the set amount of time. It follows the same organization as the data backup setting. 
 
 **4. Automated Task Schedule** 
-In the Auto-Backup there are 5 options 
+In the Auto-Backup there are 5 options; Hourly, Daily, Weekly, Monthly, and None. The Automated task schedule matches these values. 
+
+if Hourly is selected and hour is set to 43, every 43 minutes a backup will be created.
 
 **5. System/Supplements File Backup And Restore Option**
-
+This is where 
 
 **6. Backup Management**
 
