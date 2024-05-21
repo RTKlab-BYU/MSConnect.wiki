@@ -9,8 +9,8 @@ The backup setting backups the Database, Raw Files, and Processed Files. There a
 **3. Auto-Purge Settings**
 To prevent an overabundance of data the auto-purge setting deletes data after the set amount of time. It follows the same organization as the data backup setting. 
 
-**4. Automated Task Schedule**
-
+**4. Automated Task Schedule** 
+In the Auto-Backup there are 5 options 
 
 **5. System/Supplements File Backup And Restore Option**
 
