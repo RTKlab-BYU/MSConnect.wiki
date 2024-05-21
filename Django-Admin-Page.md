@@ -9,11 +9,11 @@ Users - used to give each user-specific permissions to use on the program
 ### File Manager
 This is where files are modified
 
-**Data Analysis queues** - 
+**Data Analysis queues** - If a file is uploaded and a data processor is called to work on it, a ProcessingApp object is created to store the data from the data processor.
 
-**File Storages** - For each file uploaded to MS Connect 
+**File Storages** - For each file uploaded to MS Connect a FileStorage object is created to store the file location.
 
-**Processing apps** - A setting is added for each processor installed on the program. Clicking on a ProcessingApp object
+**Processing apps** - A setting is added for each processor installed on the program. Clicking on a ProcessingApp object presents the user with the settings for that processing app.
 
 **Sample Records** - 
 
