@@ -1,12 +1,17 @@
 
 
 ### Current Data Processing Apps
+This shows which processing apps are installed on MS Connect. Clicking on the process 
 
 ### Current Workers Status
+For each processor, there is a worker that is associated. 
+The worker comes from the [Proteomics Data Processor](https://github.com/RTKlab-BYU/Proteomics_Data_Processor)
 
 ### Search Queue
 
+
 ### Data Processing Queue
+shows the last 100 processed records. 
 
 ### Figure 1: The Processing Page when it is first opened up.
 
