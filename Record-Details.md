@@ -11,7 +11,7 @@ The functions of this page include
 - compare two records
 - delete the record from the database
 
-### Left Column
+### 1. Left Column
 * **Run ID** - A numerical value assigned to each record in the order that they were created.
 * **Project Name** - The name of the project this record is a part of.
 * **User** - The user assigned to the project.
@@ -25,7 +25,7 @@ The functions of this page include
 * **Save updates** - Saves all changes made to the Record Detail.
 * **Compare** - Insert a run ID to be compared and click compare to display the two Graphs overlayed over each other.
 
-### Right Column
+### 2. Right Column
 * **Run Name** - The name of this specific record data file.
 * **QC Data** - Data created after being inserted into a processor. By default QC number1 is protein, QC number2 is peptide, QC number3 is PSM, and QC number4 is MS2. This is dependent on the type of data file that is being run.
    * **Last QC tool** - Processor used on the record.
