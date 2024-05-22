@@ -55,7 +55,7 @@ The **Records Page** is used to search and access specific record documents on t
 ### 3. Secondary Search 
 While the parameters above are used for organizing the table to specific details, this search function is used to modify and search through the created table itself. To use simply type the line of text that is on the table into the box. Multiple different lines can be used as long as they are separated by a space. 
 
-For example, The record in question is knows to have a peptide count of 1920 and the acquisition is known to of been made on April 4th with the extra_withdraw method recorded in the name. In this case multiple data types can be searched for as long as they are separated by a space. This is how it would look
+For example, The record in question is known to have a peptide count of 1920, and the acquisition is known to of been made on April 4th with the extra_withdraw method recorded in the name. In this case, multiple data types can be searched for as long as they are separated by a space. This is how it would look
 ```
 1920 Apr-04 extra_withdraw
 ```
