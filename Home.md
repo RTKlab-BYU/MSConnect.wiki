@@ -31,8 +31,8 @@ The conversion and extraction process use a 3rd party Docker container, with the
 # How do I use my existing tools
 There are various methods for utilizing 3rd party applications, depending on the type of tool.
 1. Windows applications (have to support CMD mode), using processing Node and [Processor](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/wiki)
-2. Python packages, [processing Node](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Node-and-Visulization-Node) or [Jupiter Notebook](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
-3. Docker containers, conversion_settings in usersettings or [Jupiter Notebook](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Jupiter-Notebook-for-Python-and-R)
+2. Python packages, [processing Node](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Processing-Page) or [Jupiter Notebook](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-Page)
+3. Docker containers, conversion_settings in usersettings or [Jupiter Notebook](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-Page)
 4. Other 3rd party software, [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
 
 # Demo site (limited functionality)
