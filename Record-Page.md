@@ -17,7 +17,7 @@ The **Records Page** is used to search and access specific record documents on t
 * **Record Name** - Search for keywords in the name of the record
 * **Project Name** - Search for keywords within the display name of the project (This is imported from the Raw File Uploader)
 * **Pk(Record Number)** - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a range.
-* **QC1** - Searches through the **QC1 value** of each record. Can be set as a range. The QC1 by default settings represents the number of proteins in the record, this can be changed in the [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings).
+* **QC1** - Searches through the **QC1 value** of each record. Can be set as a range. The QC1 by default settings represents the number of proteins in the record, this can be changed in the [Settings Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Settings-Page).
 * **Notes** - Searches for keywords in the recorded notes. Notes are added on the [Record Detail Page](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Record-Details)
 * **Description** - Searches keywords within the Description. (This is imported from the Raw File Uploader)
 * **Record Creator** - Only displays records created by a specific user.
