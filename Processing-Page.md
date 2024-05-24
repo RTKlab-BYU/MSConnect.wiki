@@ -1,25 +1,20 @@
-In MS Connect files are uploaded, they can then be run through a processing app.
+The **Processing Page** is used to gain information from a .raw file or other data file that needs to be processed. Processing data files allows for a better understanding of the contents of the MS run. This page contains all data processor nodes installed on MS Connect. It provides the current worker status and their connection information. Then there is a search queue which modifies a table that shows the last 100 Processes. This table can be modified by the search parameters.
 
-### 1. Current Data Processing Apps - 
-Shows which processing apps are installed on MS Connect. Clicking on the processing app to 
+### 1. Data Processing Apps - Shows installed Data Processing Nodes
+   1. PD 2.5 processor - Processes the data using PD 2.5 processor tools
+   2. DIA NN Processor - Processes the data using DIA NN processor tools
 
-   ### Processing Methods
-      1. PD 2.5 processor
-      2. DIA NN Processor
-
-   ### Future Processing Methods
-      1. Maxquant 2 processor - Generates error 404
-      2. PD 3.0 processor - Generates error 404
-      3. FragPipe processor - Generates error 404
-      4. FragPipe processor prerelease - Generates error 404
+### 2. Future Processing Methods
+   1. Maxquant 2 processor - Generates error 404
+   2. PD 3.0 processor - Generates error 404
+   3. FragPipe processor - Generates error 404
+   4. FragPipe processor prerelease - Generates error 404
 
 ### 2. Current Workers Status
-For each processor, there is a worker that is associated. 
-The worker comes from the [Proteomics Data Processor](https://github.com/RTKlab-BYU/Proteomics_Data_Processor)
+For each processor, a worker is associated. This doesn't require any setup and should work automatically. each worker is given a number. The worker IP and worker name are associated with the [Proteomics Data Processor](https://github.com/RTKlab-BYU/Proteomics_Data_Processor). The worker's last job displays the last time that that processor was used.
 
-### 3. Search Queue -
-2. Search Queue - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific record or to compare similar records. 
- - Queue Pk - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a range.
+### 3. Search Queue - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific process. 
+ - Queue Pk - Searches for the process number. The process number is created when the process is started according to when the process was created. This can be used as a range.
  - Contain record - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a range.
  - Process Name - 
  - Process Creator - 
