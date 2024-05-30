@@ -3,7 +3,9 @@ To access the Django admin page click on the help tab. Click on the Admin link t
 
 ### 2. Authentication and Authorization 
 These settings provide permissions for the users. The group setting is used to group permissions. A user can be added to a group to receive those permissions.
+
 **2A. Groups** - groups are used to give permissions to users
+
 **2B Users** - used to give each user-specific permissions to use on the program
 
 ### 3. File Manager
