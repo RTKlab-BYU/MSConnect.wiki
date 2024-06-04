@@ -14,8 +14,8 @@ The **Processing Page** is used to gain information from a .raw file or other da
 For each processor, a worker is associated. This doesn't require any setup and should work automatically. each worker is given a number. The worker IP and worker name are associated with the [Proteomics Data Processor](https://github.com/RTKlab-BYU/Proteomics_Data_Processor). The worker's last job displays the last time that that processor was used.
 
 ### 3. Search Queue - Search parameters can be used to modify the table at the bottom of the page to show more specific data. This can be used to isolate a specific process. 
- - Queue Pk - Searches for the process number. The process number is created when the process is started according to when the process was created. This can be used as a range.
- - Contain record - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a range.
+ - Queue Pk - Searches for the process number. The process number is created when the process is started according to when the process was created. This can be used as a range. 
+ - Contain record - Searches for the record number. The record number is created when the record is uploaded according to what number record in the system it is. This can be used as a range. 
  - Process Name - 
  - Process Creator - 
  - QC1 range - 
@@ -25,7 +25,7 @@ For each processor, a worker is associated. This doesn't require any setup and s
 ### 4. Data Processing Queue - 
 shows the last 100 processed records. 
 
-3. Secondary Search
+Secondary Search
 While the parameters above are used for organizing the table to specific details, this search function is used to modify and search through the created table itself. To use simply type the line of text that is on the table into the box. Multiple different lines can be used as long as they are separated by a space.
 
 For example, The record in question is known to have a peptide count of 1920, and the acquisition is known to of been made on April 4th with the extra_withdraw method recorded in the name. In this case, multiple data types can be searched for as long as they are separated by a space. This is how it would look
