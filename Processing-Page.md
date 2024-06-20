@@ -1,12 +1,12 @@
 The **Processing Page** is used to gain information from a .raw file or other data file that needs to be processed or has been processed. Processing data files allows for a better understanding of the contents of the MS run. This page contains all data processor nodes installed on MS Connect. It provides the current worker status and their connection information. The last 100 processes are presented, this table can be modified with search parameters to narrow it down to list specific data.
 
 ### 1. Automated Data Processing
-When processing data there are two ways to go about doing it. First, after uploading a file this page can be used to select a data processor and run the process. There is an automated processing step that can be activated in the 
+When processing data there are two ways to go about doing it. First, after uploading a file this page can be used to select a data processor and run the process. There is an automated processing step that can be activated on the User Settings Page. 
 
 ### 2. Data Processing Apps - Shows installed Data Processing Nodes
    1. PD 2.5 processor - Processes the data using PD 2.5 processor tools
    2. DIA NN Processor - Processes the data using DIA NN processor tools
-   3. FragPipe processor - Processes data using FragPipe Processor
+   3. Fragpipe processor - Processes data using Fragpipe Processor
 
 ### 3. Future Processing Methods
    1. Maxquant 2 processor - Generates error 404
