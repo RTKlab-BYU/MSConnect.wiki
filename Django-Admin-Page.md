@@ -1,12 +1,12 @@
 ### 1. How to Access
-To access the Django admin page click on the help tab. Click on the Admin link to be moved to the admin page.
+To access the Django admin page click on the help tab. Click on the Admin link to be moved to the admin page. This can only be accessed if logged in as an admin.
 
 ### 2. Authentication and Authorization 
 These settings provide permissions for the users. The group setting is used to group permissions. A user can be added to a group to receive those permissions.
 
-**2A. Groups** - groups are used to give permissions to users
+**2A. Groups** - Groups exist to provide easy command access to users. On this page, groups can be created/Deleted and given permission. When a user is added to a group they receive all of the permissions of that group.
 
-**2B Users** - used to give each user-specific permissions to use on the program
+**2B Users** - This page shows user data. Every created user is displayed here. Users can be added or deleted. Clicking on a user allows
 
 ### 3. File Manager
 This is where files are modified
