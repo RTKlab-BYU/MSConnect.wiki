@@ -1,0 +1,1 @@
+User manual can also be downloaded as a PDF from the following link. [MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
