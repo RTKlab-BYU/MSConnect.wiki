@@ -1,12 +1,28 @@
 # Setting up Proteomic Data Processor/Wrapper
 
-User manual can also be downloaded as a PDF from the following link. [MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
+## Table of Contents
+- [User Manual](#user-manual)
+- [Example Configuration Files](#example-omics-data-processor-configuration-files)
+- [High-level Overview](#1-high-level-overview)
+- [Installation Instructions](#2-installation-instructions)
+    - [System Requirements](#a-system-requirements)
+    - [Configuring Wrappers](#b-configuring-wrappers-to-msconnect-server)
+    - [Create Processing Workflow](#c-create-processing-workflow)
+    - [Preparing the Application](#d-preparing-the-proteomics-data-processor-application)
+- [Processing Script](#c-processing-script)
+- [Common Errors](#common-sources-of-error)
 
-Example Omics Data Processor configuration files: [WorkerSettingFile-Samples.zip](https://github.com/user-attachments/files/18145111/WorkerSettingFile-Samples.zip)
+---
 
-**Please consider download the above PDF manual as we keep formatting the following section.**
+## User Manual
+- Download the **User Manual** as a PDF: [MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
 
-***
+## Example Omics Data Processor configuration files
+- Download example configuration files: [WorkerSettingFile-Samples.zip](https://github.com/user-attachments/files/18145111/WorkerSettingFile-Samples.zip)
+
+> **Tip:** For the most updated information, please refer to the user manual linked above.
+
+---
 
 The Proteomics Data Processor is a Windows-based application designed to integrate with MSConnect and automate the processing of mass spectrometry data using third party identification software, such as FragPipe, DIA-NN, and ProteomeDiscoverer. It provides users with real time feedback on the quality of MS analysis, such as the number of protein and peptide identification to aid decision making process. This tool works in tandem with MSConnect to process the MS-based proteomics data. The program is built on C# with .net 4.5.1 (same framework as Thermo Orbitrap Tribride) for Windows platform.
 
@@ -111,82 +127,81 @@ The installation of a wrapper creates a ProcessingApp object associated with the
 
 The Proteomics Data Processor is the application installed on the computer that houses the third-party identification software like DIA NN, Fragpipe, or Proteome Discover. It is also referred to as the worker in this documentation. The worker downloads the MS files and the processing preset from MSConnect server and connect it to the identification software via command line. It can be installed on multiple computers for Parallel Processing and get through the queue faster.
 
-#### 1. Download the application from GitHub
+### 1. Download the Application from GitHub
+ - Click on the most recent release on the right panel.
+ - Download the `Proteomics_Data_Processor.zip`.
 
-a. Click on the most recent release on the right panel
+### 2. Launch the Application
+- Extract the zip folder.  
+- Run the `.exe` file from the extracted folder.  
+- Create a **desktop shortcut** for easy access.
 
-b. Download the Protemoics \_Data_Processor.zip
+### 3. Edit Application Settings
+Upon launch, the application automatically loads `default.xml`.  
+This file contains parameters that:
+- Connect the application to the **MSConnect server**.  
+- Link the application to the **local identification software**.  
 
-#### 2. Launch the application (.exe) from the zip folder after extraction and create a shortcut on the desktop.
+Settings are specific to each wrapper. The following section explains the three tabs in the application.  
+At the bottom, sample setting files for DIA NN, Fragpipe, and PD wrappers are provided.
 
-#### 3. Edit application setting. 
-The application automatically loaded \`default.xml\`upon starting, this setting file contains parameters that connects the application to the MSConnect server and to the local identification software. The setting files application is specific to individual wrapper. In this section, the setting of the three tabs on the application are explained. At the bottom of this section, you can find the sample setting files for DIA NN, Fragpipe, and PD wrapper.
+### a) Main Setting  
+Connect the application to the MSConnect server by entering the following details:
 
-a) **Main Setting**
+- **Server IP/Hostname**.  
+- **Login credentials**:  
+  - `user: search_worker`  
+  - `password: searchadmin`  
+- **Computer name and IP address**.  
+- **Assign a worker number** for identification.  
 
-- Connect the application to MSConnect server by entering the following information
+### Configure Application Settings  
 
-  1. Server IP/Hostname.
+- **Click** "pull list from server".  
+- **Select** the process app from the dropdown menu (only installed wrappers will appear).  
+- **Select checkboxes** for specific settings to apply:  
+  - [ ] Start app with Windows start.  
+  - [ ] Start process when app starts.  
+  - [ ] Ignore tasks with start time (for parallel processing).  
+  - [ ] Reverse order (queues data to process the newest runs first).  
 
-  2. Login credentials (user: \`search_worker\`, password: ‘searchadmin’)
-
-  3. Computer name and IP address.
-
-  4. Assign a worker number for identification
-
-- Configure Application Settings
-
-  1. Click pull list from server
-
-  2. Select the process app from the dropdown menu. Only wrappers that are installed will be shown in the dropdown menu.
-
-- Select the checkbox you want to implement for this specific worker
-
-  1. Start app with Windows start.
-
-  2. Start process when app starts.
-
-  3. Ignore tasks with start time (for parallel processing).
-
- 4. Reverse order (queues data to process the newest runs first)
-
-- Provide worker status.
-
- 1. Time stamp when an analysis queue started and finished
-
- 2. The queue number for the analysis being processed
-
- 3. The total time spent for the analysis being processed
-
- 4. Worker status
-
- 5. The last time that the application being checked by the server.
+### Worker Status Information
+- **Timestamp** of queue start and finish.  
+- **Queue number** for the current analysis.  
+- **Total time** spent on the analysis.  
+- **Worker status**.  
+- **Last server check-in** time.
 
 ![image](https://github.com/user-attachments/assets/594643c8-b716-4cc0-8108-b3d36bc0d70b)
 
 _Proteomic Data Processor-Main Settings tab_
 
-b) **Input_output**
-    - Create Temporary Folders that store the MS file to be processed and the output files generated by the identification software. (e.g., \`D:\\QC_DIA\`). Files in this folder will be cleared once the analysis finished and all the output files are uploaded to MSConnect (shows in Processing page).
-    - In each of the Output slot (1 -6), indicates the output files path and name under the temporary folder folder you would like to upload to MSConnect. The file name must match exactly for successful uploads. For example, \`report.pr_matrix.tsv\`, \`report.pg_matrix.tsv\`, \`report_stats.ts\`,and \`report_log.txt\` are uploaded as output file 1 to 4 in the example screenshot for DIA NN wrapper.
+### b) **Input_output**
 
-c). **Processing Script.**
+Create Temporary Folders that store the MS file to be processed and the output files generated by the identification software. (e.g., \`D:\\QC_DIA\`). Files in this folder will be cleared once the analysis finished and all the output files are uploaded to MSConnect (shows in Processing page).
+
+In each of the Output slot (1 -6), indicates the output files path and name under the temporary folder folder you would like to upload to MSConnect. The file name must match exactly for successful uploads. For example, \`report.pr_matrix.tsv\`, \`report.pg_matrix.tsv\`, \`report_stats.ts\`,and \`report_log.txt\` are uploaded as output file 1 to 4 in the example screenshot for DIA NN wrapper.
+
+### c). **Processing Script**
 
 The processing script is the command line that sends the search request and parameter to the identification software. The script is varied between wrappers. Below are the examples script for different wrappers. The most critical variation from user to use is the path to the execution file of the identification software of the choice.
 
-- **Fragpipe:**
+### **FragPipe:**
+```bash
+/c C:\Fragpipe_22\fragpipe\bin\fragpipe.bat --headless --workflow &&input_1&& --manifest &&input_2&& --workdir D:\QC_fragpipe\ --config-tools-folder C:\Fragpipe_22\fragpipe\tools\
+```
 
-/c C:\\Fragpipe_22\\fragpipe\\bin\\fragpipe.bat --headless --workflow &&input_1&& --manifest &&input_2&& --workdir D:\\QC_fragpipe\\ --config-tools-folder C:\\Fragpipe_22\\fragpipe\\tools\\
-
-- **DIA NN**
-
+### **DIA-NN:**
+```bash
 /c C:\\DIA-NN\\1.9\\DiaNN.exe --out D:\\QC_DIA\\report.tsv &&loop&& --f &&raw_file_name&& &&loop&&
+```
 
-- **Proteome Discover**
-
+### **Proteome Discover:**
+```bash
 /c DiscovererDaemon.exe -c custom &&loop&& -a custom &&raw_file_name&& &&loop&& -r &&output&&.msf -b -e custom ANY &&input_1&&;&&input_2&&
+```
 
-d. **Setting files example.** Follow the instructions to tailor the setting to your need and save it as \`default.xml\` in the file location of the application.
+### d. **Setting files example.** Follow the instructions to tailor the setting to your need and save it as \`default.xml\` in the file location of the application.
     - Default_DIANN.xml
     - Default_Fragpipe.xml
     - Default_PD.xml
@@ -211,7 +226,7 @@ d. **Setting files example.** Follow the instructions to tailor the setting to y
 1. Make sure the path and files for FSATA and Speclib are identical as in the input files of the preset across all computers that house processor application/workers .
 2. The worker number is different between all processing application/worker.
 
-**Common sources of error.**
+### **Common sources of error**
 
 - **Failed to verify workflow post set up.** Always test the worker and preset after setting up or making edition.
 - **naming conventions and folder structures** doesn’t match the preset on MSConnect.
