@@ -4,8 +4,12 @@ Proteomic Data Manager is a Web-based, flexible, open-source platform for automa
 
 User manual can also be downloaded as a PDF from the following link.
 [MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
-# How does it work
 
+## Support & Setup Assistance
+If you require any help with installation, configuration, or general usage, our dedicated support team is here to assist you.  
+Please contact us at [msconnectservice@gmail.com](mailto:msconnectservice@gmail.com).
+
+# How does it work
 
 The following diagram illustrates the key steps in the data management platform.
 1. Mass spec data is automatically transferred from individual control PCs to the server through the Raw File Uploader. The upload process is vendor independent and can work with any MS system that uses files or folders for storage, as the Raw File Uploader performs the upload based on OS-level file changes, rather than vendor-specific scripts. For more information, see the [Raw File Uploader](https://github.com/RTKlab-BYU/Raw_File_Uploader/wiki).
