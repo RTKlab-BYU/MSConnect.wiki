@@ -9,5 +9,4 @@
 * [Creating Processer Presets](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Creating-a-Automatic-QC-Setting-Preset)
 * [Jupiter Notebook for Python and R](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Advanced-Page)
 * [Data Structure/database scheme](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Database-schema-data-Structure)
-* [REST API](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/REST-API)
 * [FAQ](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/FAQ)
