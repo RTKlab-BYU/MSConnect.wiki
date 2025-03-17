@@ -1,7 +1,7 @@
 ### [Overview of Application](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki)
 
 ### Installation Guides
-* [How does Processing module work and how to set up](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-Setup-Procssing-Modules)
+* [Setting up Proteomic Data Processor/Wrapper](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/How-to-Setup-Procssing-Modules)
 
 ### Website Pages
    * [Page Organization](https://github.com/RTKlab-BYU/Proteomic-Data-Manager/wiki/Page-Organization)
